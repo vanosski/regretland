@@ -2,8 +2,45 @@ import React, { useState, useEffect } from 'react';
 import { Swords } from 'lucide-react';
 import { unitData } from '../assets/unit-data';
 
-const formatName = (key) =>
-  key.split('_').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+const BUFF_NAMES = {
+  Infantry_hp_def: 'Infantry Health & Defense',
+  Infantry_dmg: 'Infantry Damage & Damage Reduction',
+  Infantry_attack: 'Infantry Attack',
+  Cav_attack: 'Cavalry Attack',
+  Cav_hp_def: 'Cavalry Health & Defense',
+  Cav_dmg: 'Cavalry Damage & Damage Reduction',
+  Archer_attack: 'Archer Attack',
+  Archer_hp_def: 'Archer Health & Defense',
+  Archer_dmg: 'Archer Damage & Damage Reduction',
+  Siege_attack: 'Siege Attack',
+  Siege_hp_def: 'Siege Health & Defense',
+  Siege_dmg: 'Siege Damage & Damage Reduction',
+  Troop_attack: 'Troop Attack',
+  Troop_health: 'Troop Health',
+  Troop_defence: 'Troop Defense',
+  Troop_dmg: 'Troop Damage',
+  Troop_dmg_red: 'Troop Damage Reduction',
+};
+
+const BUILDING_NAMES = {
+  Infantry_hp_def: 'Castle',
+  Infantry_dmg: 'Wall',
+  Infantry_attack: 'Barracks',
+  Cav_attack: 'Stables',
+  Cav_hp_def: 'Watchtower',
+  Cav_dmg: 'War Fortress',
+  Archer_attack: 'Range',
+  Archer_hp_def: 'University',
+  Archer_dmg: 'Hideout Cave',
+  Siege_attack: 'Siege Workshop',
+  Siege_hp_def: 'Hospital',
+  Siege_dmg: 'Storehouse',
+  Troop_attack: 'Lion Throne',
+  Troop_health: 'Embassy',
+  Troop_defence: 'Hall of War',
+  Troop_dmg: 'Market',
+  Troop_dmg_red: 'Wishing Land',
+};
 
 const calcRow = (unitKey, level, star) => {
   const u = unitData[unitKey];
@@ -43,6 +80,7 @@ const GloryPage = () => {
   const [strategy, setStrategy] = useState('attack');
   const [protWeight, setProtWeight] = useState(50);
   const [gloryBalance, setGloryBalance] = useState('');
+  const [showDetailed, setShowDetailed] = useState(false);
 
   const update = (i, field, raw) => {
     let v = parseInt(raw) || 0;
@@ -65,8 +103,16 @@ const GloryPage = () => {
     setRows(next);
   };
 
+  const getMaxStar = (level) => {
+    if (level >= 50) return 10;
+    if (level >= 40) return 9;
+    if (level >= 30) return 7;
+    return 5;
+  };
+
   const clear = () => setRows(keys.map(k => ({ key: k, level: 0, star: 0 })));
   const maximize = () => setRows(rows.map(r => ({ ...r, level: 50 })));
+  const maximizeStars = () => setRows(rows.map(r => ({ ...r, star: getMaxStar(r.level) })));
 
   const autoDistributeStars = () => {
     const currentTotalCost = rows.reduce((acc, r) => {
@@ -267,15 +313,32 @@ const GloryPage = () => {
               <button className="btn-primary" onClick={autoDistributeStars} style={{ padding: '0.6rem 1.5rem', fontSize: '0.9rem' }}>
                 Auto-Distribute Stars
               </button>
+              <button
+                onClick={() => setShowDetailed(v => !v)}
+                style={{
+                  padding: '0.6rem 1.1rem',
+                  fontSize: '0.85rem',
+                  borderRadius: '8px',
+                  cursor: 'pointer',
+                  background: showDetailed ? 'rgba(34,211,238,0.18)' : 'rgba(255,255,255,0.06)',
+                  border: `1px solid ${showDetailed ? 'var(--cyan)' : 'rgba(255,255,255,0.16)'}`,
+                  color: showDetailed ? 'var(--cyan)' : '#d1d5db',
+                  fontWeight: 600,
+                  transition: 'all 0.2s',
+                }}
+              >
+                {showDetailed ? 'Hide Details' : 'Detailed'}
+              </button>
             </div>
           </div>
 
           <div className="table-wrap">
-            <table className="data-table">
+            <table className="data-table" style={{ fontSize: '1rem' }}>
               <thead>
                 <tr>
-                  <th style={{ width: 40 }}>#</th>
-                  <th>Unit Type</th>
+                  {showDetailed && <th style={{ width: 40, fontSize: '0.9rem' }}>#</th>}
+                  <th style={{ fontSize: '0.9rem' }}>Building</th>
+                  <th style={{ fontSize: '0.9rem' }}>Buff</th>
                   <th style={{ width: 90 }}>
                     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.2rem' }}>
                       Level
@@ -294,11 +357,32 @@ const GloryPage = () => {
                       </button>
                     </div>
                   </th>
-                  <th style={{ width: 90 }}>Stars</th>
-                  <th>Stats ↑</th>
-                  <th>Glory Cost</th>
-                  <th>Protection</th>
-                  <th>Attack</th>
+                  <th style={{ width: 90 }}>
+                    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.2rem' }}>
+                      Stars
+                      <button 
+                        onClick={maximizeStars} 
+                        style={{ 
+                          background: 'rgba(34,211,238,0.1)', border: '1px solid rgba(34,211,238,0.3)', 
+                          color: 'var(--cyan)', fontSize: '0.65rem', padding: '0.1rem 0.4rem', 
+                          borderRadius: '4px', cursor: 'pointer', transition: 'all 0.2s',
+                          textTransform: 'uppercase', letterSpacing: '0.5px'
+                        }}
+                        onMouseEnter={e => { e.target.style.background = 'rgba(34,211,238,0.2)'; e.target.style.borderColor = 'var(--cyan)'; }}
+                        onMouseLeave={e => { e.target.style.background = 'rgba(34,211,238,0.1)'; e.target.style.borderColor = 'rgba(34,211,238,0.3)'; }}
+                      >
+                        Max All
+                      </button>
+                    </div>
+                  </th>
+                  {showDetailed && (
+                    <>
+                      <th>Stats ↑</th>
+                      <th>Glory Cost</th>
+                      <th>Protection</th>
+                      <th>Attack</th>
+                    </>
+                  )}
                 </tr>
               </thead>
               <tbody>
@@ -306,9 +390,12 @@ const GloryPage = () => {
                   const c = calcRow(r.key, r.level, r.star);
                   return (
                     <tr key={r.key}>
-                      <td className="text-muted" style={{ fontSize: '0.8rem' }}>{i + 1}</td>
-                      <td className="font-heading" style={{ fontSize: '0.88rem', letterSpacing: '0.5px' }}>
-                        {formatName(r.key)}
+                      {showDetailed && <td className="text-muted" style={{ fontSize: '0.92rem' }}>{i + 1}</td>}
+                      <td className="font-heading" style={{ fontSize: '1.02rem', letterSpacing: '0.5px', color: '#f3f4f6' }}>
+                        {BUILDING_NAMES[r.key] || r.key}
+                      </td>
+                      <td className="text-muted" style={{ fontSize: '0.98rem' }}>
+                        {BUFF_NAMES[r.key] || r.key}
                       </td>
                       <td>
                         <input
@@ -328,27 +415,61 @@ const GloryPage = () => {
                           onChange={e => update(i, 'star', e.target.value)}
                         />
                       </td>
-                      <td className="text-green">{c.statIncrease.toFixed(2)}%</td>
-                      <td className="text-gold">{c.totalCost.toLocaleString()}</td>
-                      <td className="text-muted">{c.prot.toFixed(2)}%</td>
-                      <td className="text-muted">{c.attack.toFixed(2)}%</td>
+                      {showDetailed && (
+                        <>
+                          <td className="text-green">{c.statIncrease.toFixed(2)}%</td>
+                          <td className="text-gold">{c.totalCost.toLocaleString()}</td>
+                          <td className="text-muted">{c.prot.toFixed(2)}%</td>
+                          <td className="text-muted">{c.attack.toFixed(2)}%</td>
+                        </>
+                      )}
                     </tr>
                   );
                 })}
               </tbody>
-              <tfoot>
-                <tr>
-                  <td colSpan="4" className="text-right font-heading" style={{ fontSize: '0.8rem', letterSpacing: '2px', textTransform: 'uppercase', color: 'var(--gold)' }}>
-                    Totals
-                  </td>
-                  <td className="text-green" style={{ fontWeight: 700 }}>{totals.stat.toFixed(2)}%</td>
-                  <td className="text-gold" style={{ fontWeight: 700 }}>{totals.cost.toLocaleString()}</td>
-                  <td style={{ fontWeight: 600 }}>{totals.prot.toFixed(2)}%</td>
-                  <td style={{ fontWeight: 600 }}>{totals.attack.toFixed(2)}%</td>
-                </tr>
-              </tfoot>
+              {showDetailed && (
+                <tfoot>
+                  <tr>
+                    <td colSpan="5" className="text-right font-heading" style={{ fontSize: '0.8rem', letterSpacing: '2px', textTransform: 'uppercase', color: 'var(--gold)' }}>
+                      Totals
+                    </td>
+                    <td />
+                    <td className="text-gold" style={{ fontWeight: 700 }}>{totals.cost.toLocaleString()}</td>
+                    <td style={{ fontWeight: 600 }}>{totals.prot.toFixed(2)}%</td>
+                    <td style={{ fontWeight: 600 }}>{totals.attack.toFixed(2)}%</td>
+                  </tr>
+                </tfoot>
+              )}
             </table>
           </div>
+
+          {!showDetailed && (
+            <div style={{
+              display: 'flex',
+              justifyContent: 'flex-end',
+              gap: '2rem',
+              flexWrap: 'wrap',
+              marginTop: '1rem',
+              padding: '0.85rem 1.25rem',
+              background: 'rgba(255,255,255,0.04)',
+              border: '1px solid rgba(255,255,255,0.1)',
+              borderRadius: '8px',
+              fontSize: '0.95rem',
+            }}>
+              <div>
+                <span className="text-muted">Total Protection: </span>
+                <span style={{ fontWeight: 700, color: '#f3f4f6' }}>{totals.prot.toFixed(2)}%</span>
+              </div>
+              <div>
+                <span className="text-muted">Total Attack: </span>
+                <span style={{ fontWeight: 700, color: '#f3f4f6' }}>{totals.attack.toFixed(2)}%</span>
+              </div>
+              <div>
+                <span className="text-muted">Total Glory Cost: </span>
+                <span className="text-gold" style={{ fontWeight: 700 }}>{totals.cost.toLocaleString()}</span>
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </div>
