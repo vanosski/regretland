@@ -6,7 +6,7 @@ import '../index.css';
 const CeremonyPage = () => {
   useEffect(() => {
     document.body.style.backgroundImage = `
-        linear-gradient(to bottom, rgba(8,11,20,0.78) 0%, rgba(8,11,20,0.92) 50%, rgba(8,11,20,0.99) 100%),
+        linear-gradient(to bottom, rgba(8,11,20,0.28) 0%, rgba(8,11,20,0.48) 55%, rgba(8,11,20,0.74) 100%),
         url('/ceremony_banner.png')
     `;
     document.body.style.backgroundSize = 'cover';
@@ -263,9 +263,9 @@ const CeremonyPage = () => {
         <div className="card" style={{ 
           flex: '1 1 350px',
           padding: '2rem', 
-          background: 'rgba(6, 8, 20, 0.82)', 
-          backdropFilter: 'blur(20px)',
-          WebkitBackdropFilter: 'blur(20px)',
+          background: 'rgba(6, 8, 20, 0.58)', 
+          backdropFilter: 'blur(12px)',
+          WebkitBackdropFilter: 'blur(12px)',
           borderRadius: '12px',
           border: '1px solid rgba(255,255,255,0.14)',
           boxShadow: '0 8px 32px rgba(0,0,0,0.7)',
@@ -292,11 +292,11 @@ const CeremonyPage = () => {
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', marginBottom: '2rem' }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '1rem', background: 'rgba(255,255,255,0.09)', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.14)' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '1rem', background: 'rgba(6, 8, 20, 0.72)', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.14)' }}>
               <span style={{ color: '#d1d5db', fontSize: '0.95rem' }}>Tasks & Chest Drops</span>
               <span style={{ color: '#22d3ee', fontSize: '1.2rem', fontWeight: 700 }}>{totalDrops.toLocaleString()}</span>
             </div>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '1rem', background: 'rgba(255,255,255,0.09)', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.14)' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '1rem', background: 'rgba(6, 8, 20, 0.72)', borderRadius: '8px', border: '1px solid rgba(255,255,255,0.14)' }}>
               <span style={{ color: '#d1d5db', fontSize: '0.95rem' }}>Missing Drops</span>
               <span style={{ color: missingDrops === 0 ? '#10b981' : '#f59e0b', fontSize: '1.2rem', fontWeight: 700 }}>{missingDrops.toLocaleString()}</span>
             </div>
@@ -340,9 +340,9 @@ const CeremonyPage = () => {
         <div className="card" style={{ 
           flex: '3 1 600px',
           padding: '2rem', 
-          background: 'rgba(6, 8, 20, 0.82)', 
-          backdropFilter: 'blur(20px)',
-          WebkitBackdropFilter: 'blur(20px)',
+          background: 'rgba(6, 8, 20, 0.58)', 
+          backdropFilter: 'blur(12px)',
+          WebkitBackdropFilter: 'blur(12px)',
           borderRadius: '12px',
           border: '1px solid rgba(255,255,255,0.14)',
           boxShadow: '0 8px 32px rgba(0,0,0,0.7)',

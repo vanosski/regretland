@@ -17,9 +17,9 @@ const EMERALD = '#10b981';
 
 const panelStyle = {
   padding: '2rem',
-  background: 'rgba(6, 8, 20, 0.82)',
-  backdropFilter: 'blur(20px)',
-  WebkitBackdropFilter: 'blur(20px)',
+  background: 'rgba(6, 8, 20, 0.58)',
+  backdropFilter: 'blur(12px)',
+  WebkitBackdropFilter: 'blur(12px)',
   borderRadius: '12px',
   border: '1px solid rgba(255,255,255,0.14)',
   boxShadow: '0 8px 32px rgba(0,0,0,0.7)',
@@ -32,9 +32,9 @@ const metricRow = (label, value, color, bg) => (
       justifyContent: 'space-between',
       alignItems: 'center',
       padding: '1rem',
-      background: bg || 'rgba(255,255,255,0.06)',
+      background: bg || 'rgba(6, 8, 20, 0.72)',
       borderRadius: '8px',
-      border: `1px solid ${bg ? 'transparent' : 'rgba(255,255,255,0.12)'}`,
+      border: `1px solid ${bg ? 'transparent' : 'rgba(255,255,255,0.14)'}`,
     }}
   >
     <span style={{ color: '#d1d5db', fontSize: '0.9rem' }}>{label}</span>
@@ -45,9 +45,8 @@ const metricRow = (label, value, color, bg) => (
 const HalloweenPage = () => {
   useEffect(() => {
     document.body.style.backgroundImage = `
-      radial-gradient(circle at 15% 5%, rgba(124,58,237,0.35) 0%, transparent 45%),
-      radial-gradient(circle at 85% 90%, rgba(249,115,22,0.28) 0%, transparent 50%),
-      linear-gradient(to bottom, rgba(8,11,20,0.90) 0%, rgba(8,11,20,0.98) 100%)
+      linear-gradient(to bottom, rgba(8,11,20,0.45) 0%, rgba(8,11,20,0.65) 55%, rgba(8,11,20,0.85) 100%),
+      url('/halloween_banner.jpg')
     `;
     document.body.style.backgroundSize = 'cover';
     document.body.style.backgroundPosition = 'center top';

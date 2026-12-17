@@ -67,6 +67,15 @@ const TOOLS = [
     bgStyle: 'radial-gradient(circle at top left, rgba(249,115,22,0.18) 0%, transparent 55%), radial-gradient(circle at bottom right, rgba(124,58,237,0.20) 0%, transparent 55%), linear-gradient(135deg, rgba(10,12,28,0.9) 0%, rgba(24,12,30,0.9) 100%)',
     icon: <Ghost size={28} />
   },
+  {
+    title: 'Christmas Planner',
+    to: '/christmas',
+    color: '#10b981',
+    glow: 'rgba(16,185,129,0.8)',
+    border: '1px solid rgba(16,185,129,0.4)',
+    bgStyle: 'radial-gradient(circle at top left, rgba(239,68,68,0.18) 0%, transparent 55%), radial-gradient(circle at bottom right, rgba(16,185,129,0.20) 0%, transparent 55%), linear-gradient(135deg, rgba(10,18,24,0.9) 0%, rgba(16,24,20,0.9) 100%)',
+    icon: <span style={{ fontSize: '26px', lineHeight: 1 }}>🎄</span>
+  },
 ];
 
 export default function Home() {

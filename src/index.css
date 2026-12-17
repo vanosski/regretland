@@ -124,6 +124,12 @@ input, select, textarea { font-family: var(--font-body); }
    ============================================================ */
 .page-wrapper { min-height: 100vh; display: flex; flex-direction: column; }
 .main-content { flex: 1; padding: 88px 1.5rem 3rem; max-width: 1240px; margin: 0 auto; width: 100%; }
+@media (max-width: 1280px) and (min-width: 1051px) {
+  .main-content { padding-top: 130px; }
+}
+@media (max-width: 1050px) and (min-width: 769px) {
+  .main-content { padding-top: 175px; }
+}
 
 /* ============================================================
    NAVBAR — Aurora Gradient
@@ -170,13 +176,21 @@ input, select, textarea { font-family: var(--font-body); }
 }
 
 .logo-dept {
-  color: #f8fafc;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #fce7f3;
+  text-transform: none;
 }
 
 .logo-regret {
-  background: linear-gradient(to right, #ff6dcb, #e879f9, #a78bfa);
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  background: linear-gradient(90deg, #ff4d94, #f472b6, #e879f9, #a78bfa);
   -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-  filter: drop-shadow(0 0 12px var(--glow-pink));
+  filter: drop-shadow(0 0 14px rgba(244, 114, 182, 0.75));
 }
 
 .logo-link:hover .logo-regret { filter: drop-shadow(0 0 20px var(--glow-pink)); }

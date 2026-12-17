@@ -8,7 +8,8 @@ import EchoPage    from './pages/EchoPage';
 import GloryPage    from './pages/GloryPage';
 import CeremonyPage from './pages/CeremonyPage';
 import HalloweenPage from './pages/HalloweenPage';
-import { Wand2, Sparkles, Gem, Swords, Droplet, Crown, Menu, X } from 'lucide-react';
+import ChristmasPage from './pages/ChristmasPage';
+import { Wand2, Sparkles, Gem, Swords, Droplet, Crown, Ghost, Snowflake, Menu, X } from 'lucide-react';
 import './index.css';
 
 import { useLocation } from 'react-router-dom';
@@ -335,7 +336,10 @@ function App() {
                 <Crown size={16} /> Ceremony
               </NavLink>
               <NavLink to="/halloween" onClick={() => setIsMenuOpen(false)} className={({ isActive }) => 'nav-link' + (isActive ? ' active' : '')} style={{display:'flex', alignItems:'center', gap:'6px'}}>
-                🎃 Halloween
+                <Ghost size={16} /> Halloween
+              </NavLink>
+              <NavLink to="/christmas" onClick={() => setIsMenuOpen(false)} className={({ isActive }) => 'nav-link' + (isActive ? ' active' : '')} style={{display:'flex', alignItems:'center', gap:'6px'}}>
+                <Snowflake size={16} /> Christmas
               </NavLink>
             </div>
           </div>
@@ -351,6 +355,7 @@ function App() {
             <Route path="/echo"      element={<EchoPage />} />
             <Route path="/ceremony"  element={<CeremonyPage />} />
             <Route path="/halloween" element={<HalloweenPage />} />
+            <Route path="/christmas" element={<ChristmasPage />} />
           </Routes>
         </main>
 
