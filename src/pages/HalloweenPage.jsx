@@ -17,9 +17,9 @@ const EMERALD = '#10b981';
 
 const panelStyle = {
   padding: '2rem',
-  background: 'rgba(6, 8, 20, 0.58)',
-  backdropFilter: 'blur(12px)',
-  WebkitBackdropFilter: 'blur(12px)',
+  background: 'rgba(6, 8, 20, 0.42)',
+  backdropFilter: 'blur(8px)',
+  WebkitBackdropFilter: 'blur(8px)',
   borderRadius: '12px',
   border: '1px solid rgba(255,255,255,0.14)',
   boxShadow: '0 8px 32px rgba(0,0,0,0.7)',
@@ -37,8 +37,8 @@ const metricRow = (label, value, color, bg) => (
       border: `1px solid ${bg ? 'transparent' : 'rgba(255,255,255,0.14)'}`,
     }}
   >
-    <span style={{ color: '#d1d5db', fontSize: '0.9rem' }}>{label}</span>
-    <span style={{ color, fontSize: '1.2rem', fontWeight: 700 }}>{value}</span>
+    <span style={{ color: '#e2e8f0', fontSize: '0.98rem', fontWeight: 500 }}>{label}</span>
+    <span style={{ color, fontSize: '1.28rem', fontWeight: 700 }}>{value}</span>
   </div>
 );
 
@@ -189,19 +189,13 @@ const HalloweenPage = () => {
   const milestoneTasks = stage.tasks.filter(t => t.category === 'Milestone');
 
   return (
-    <div className="calc-page fade-in-up" style={{ maxWidth: '1400px', margin: '0 auto', paddingBottom: '4rem' }}>
-      <header className="page-header" style={{ marginBottom: '2rem' }}>
-        <h1 className="page-title" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem' }}>
-          <Ghost size={32} color={PUMPKIN} /> Halloween Planner
-        </h1>
-        <p style={{ color: 'var(--text-dim, #9ca3af)', marginTop: '0.5rem', textAlign: 'center' }}>
-          🎃 Turn task rewards into a daily monster-slaying schedule — {EVENT_DAYS} days, 5 stages, 1 goal.
-        </p>
-      </header>
-
-      <div style={{ display: 'flex', gap: '2rem', flexWrap: 'wrap', alignItems: 'flex-start' }}>
+    <div className="calc-page fade-in-up" style={{ maxWidth: '1400px', margin: '0 auto', paddingTop: '4.5rem', paddingBottom: '4rem' }}>
+      <div style={{ display: 'flex', gap: '2.5rem', flexWrap: 'wrap', alignItems: 'flex-start' }}>
         {/* Sticky Dashboard */}
-        <div className="card" style={{ ...panelStyle, flex: '1 1 340px', position: 'sticky', top: '100px', marginBottom: 0 }}>
+        <div className="card" style={{ ...panelStyle, flex: '1 1 340px', position: 'sticky', top: '80px', marginBottom: 0 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem', fontSize: '1.15rem', fontWeight: 700, color: '#f8fafc' }}>
+            <Ghost size={20} color={PUMPKIN} /> Halloween Planner
+          </div>
           <div style={{ marginBottom: '1.25rem' }}>
             <label
               style={{
@@ -242,51 +236,6 @@ const HalloweenPage = () => {
                 style={{ marginTop: '0.6rem', padding: '0.6rem 0.85rem' }}
               />
             )}
-          </div>
-
-          <div style={{ marginBottom: '1.5rem' }}>
-            <span
-              style={{
-                display: 'block',
-                color: '#9ca3af',
-                marginBottom: '0.6rem',
-                fontSize: '0.8rem',
-                fontWeight: 700,
-                textTransform: 'uppercase',
-                letterSpacing: '1px',
-              }}
-            >
-              Quick Presets
-            </span>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-              {presetOptions.map(p => {
-                const isActive = activePreset === p.key;
-                const isClear = p.key === 'clear_all';
-                const color = isClear ? '#f87171' : p.key === 'select_all' ? VIOLET : PUMPKIN;
-                return (
-                  <button
-                    key={p.key}
-                    onClick={() => applyPreset(p.key)}
-                    style={{
-                      background: isActive ? `${color}2e` : 'rgba(255,255,255,0.05)',
-                      border: `1px solid ${isActive ? color : 'rgba(255,255,255,0.16)'}`,
-                      color: isActive ? color : '#d1d5db',
-                      padding: '0.45rem 0.85rem',
-                      borderRadius: '20px',
-                      fontSize: '0.78rem',
-                      fontWeight: 700,
-                      fontFamily: 'var(--font-heading)',
-                      letterSpacing: '0.5px',
-                      cursor: 'pointer',
-                      transition: 'all 0.2s',
-                      boxShadow: isActive ? `0 0 12px ${color}40` : 'none',
-                    }}
-                  >
-                    {p.label}
-                  </button>
-                );
-              })}
-            </div>
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginBottom: '1.5rem' }}>

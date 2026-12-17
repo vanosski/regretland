@@ -25,27 +25,21 @@ const EchoPage = () => {
   const data = echoData[activeTab];
 
   return (
-    <div className="calc-page fade-in-up" style={{ maxWidth: '1200px', margin: '0 auto', paddingBottom: '4rem' }}>
-      <header className="page-header" style={{ marginBottom: '1.5rem' }}>
-        <h1 className="page-title" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem' }}>
-          <Droplet size={32} color="#22d3ee" /> Echo Upgrades
-        </h1>
-        <p style={{ color: 'var(--text-dim)', marginTop: '0.5rem', textAlign: 'center' }}>
-          Battle Equipment Echo (Resonance) Upgrade Data
-        </p>
-      </header>
-
-      <div className="card" style={{ 
-        padding: '2rem', 
-        maxWidth: '1100px', 
-        margin: '0 auto', 
-        background: 'rgba(0, 0, 0, 0.45)', 
-        backdropFilter: 'blur(12px)',
-        WebkitBackdropFilter: 'blur(12px)',
+    <div className="calc-page fade-in-up" style={{ maxWidth: '1200px', margin: '0 auto', paddingTop: '4.5rem', paddingBottom: '4rem' }}>
+      <div className="card" style={{
+        padding: '2rem',
+        maxWidth: '1100px',
+        margin: '0 auto',
+        background: 'rgba(6, 8, 20, 0.16)',
+        backdropFilter: 'blur(3px)',
+        WebkitBackdropFilter: 'blur(3px)',
         borderRadius: '12px',
         border: '1px solid rgba(255,255,255,0.08)',
         boxShadow: '0 8px 32px rgba(0,0,0,0.5)'
       }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.25rem', fontSize: '1.15rem', fontWeight: 700, color: '#f8fafc' }}>
+          <Droplet size={20} color="#22d3ee" /> Echo Upgrades
+        </div>
         
         {/* Dropdown */}
         <div className="glass-select-container">
@@ -62,7 +56,7 @@ const EchoPage = () => {
 
         {/* Data Table */}
         <div style={{ overflowX: 'auto' }}>
-          <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'center' }}>
+          <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'center', fontSize: '1.12rem' }}>
             <thead>
               <tr style={{ borderBottom: '1px solid rgba(255,255,255,0.1)' }}>
                 {data.columns.map((col, idx) => (

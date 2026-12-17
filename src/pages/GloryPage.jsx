@@ -61,7 +61,7 @@ const calcRow = (unitKey, level, star) => {
 const GloryPage = () => {
   useEffect(() => {
     document.body.style.backgroundImage = `
-      linear-gradient(to bottom, rgba(8,11,20,0.55) 0%, rgba(8,11,20,0.80) 55%, rgba(8,11,20,0.97) 100%),
+      linear-gradient(to bottom, rgba(8,11,20,0.45) 0%, rgba(8,11,20,0.68) 55%, rgba(8,11,20,0.90) 100%),
       url('/glory_banner.webp')
     `;
     document.body.style.backgroundSize = 'cover';
@@ -249,13 +249,12 @@ const GloryPage = () => {
   const balance = (Number(gloryBalance) || 0) - totals.cost;
 
   return (
-    <div className="calc-page fade-in-up" style={{ maxWidth: '1200px', margin: '0 auto' }}>
+    <div className="calc-page fade-in-up" style={{ maxWidth: '1200px', margin: '0 auto', paddingTop: '4.5rem' }}>
       <div>
-        <header className="page-header">
-          <h1 className="page-title"><Swords size={32} /> Glory Calculator</h1>
-        </header>
-
-        <div className="card" style={{ padding: '1.5rem' }}>
+        <div className="card" style={{ padding: '1.5rem', background: 'rgba(6, 8, 20, 0.14)', backdropFilter: 'blur(3px)', WebkitBackdropFilter: 'blur(3px)' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.25rem', fontSize: '1.15rem', fontWeight: 700, color: '#f8fafc' }}>
+            <Swords size={20} color="#22d3ee" /> Glory Calculator
+          </div>
           
           {/* Controls - Moved to Top */}
           <div className="glory-controls" style={{ padding: '1rem', background: 'rgba(0,0,0,0.2)', borderRadius: '8px', marginBottom: '1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
@@ -278,6 +277,14 @@ const GloryPage = () => {
                 <span style={{ fontSize: '0.7rem', textTransform: 'uppercase', letterSpacing: '1px', color: 'var(--text-muted)' }}>Left Over / Short</span>
                 <span className={balance < 0 ? 'text-red' : 'text-green'} style={{ fontSize: '1.2rem', fontWeight: 'bold' }}>
                   {balance.toLocaleString()}
+                </span>
+              </div>
+              <div style={{ display: 'flex', flexDirection: 'column', marginLeft: '0.75rem' }}>
+                <span style={{ fontSize: '0.7rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '1px' }}>
+                  Left to Max
+                </span>
+                <span style={{ fontSize: '1.1rem', fontWeight: 700, color: 'var(--gold)' }}>
+                  {Math.max(0, 12540663 - totals.cost).toLocaleString()}
                 </span>
               </div>
             </div>
@@ -333,12 +340,12 @@ const GloryPage = () => {
           </div>
 
           <div className="table-wrap">
-            <table className="data-table" style={{ fontSize: '1rem' }}>
+            <table className="data-table" style={{ fontSize: '1.08rem' }}>
               <thead>
                 <tr>
-                  {showDetailed && <th style={{ width: 40, fontSize: '0.9rem' }}>#</th>}
-                  <th style={{ fontSize: '0.9rem' }}>Building</th>
-                  <th style={{ fontSize: '0.9rem' }}>Buff</th>
+                  {showDetailed && <th style={{ width: 40, fontSize: '0.95rem' }}>#</th>}
+                  <th style={{ fontSize: '0.95rem' }}>Building</th>
+                  <th style={{ fontSize: '0.95rem' }}>Buff</th>
                   <th style={{ width: 90 }}>
                     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.2rem' }}>
                       Level
@@ -390,11 +397,11 @@ const GloryPage = () => {
                   const c = calcRow(r.key, r.level, r.star);
                   return (
                     <tr key={r.key}>
-                      {showDetailed && <td className="text-muted" style={{ fontSize: '0.92rem' }}>{i + 1}</td>}
-                      <td className="font-heading" style={{ fontSize: '1.02rem', letterSpacing: '0.5px', color: '#f3f4f6' }}>
+                      {showDetailed && <td className="text-muted" style={{ fontSize: '0.98rem' }}>{i + 1}</td>}
+                      <td className="font-heading" style={{ fontSize: '1.1rem', letterSpacing: '0.5px', color: '#f3f4f6' }}>
                         {BUILDING_NAMES[r.key] || r.key}
                       </td>
-                      <td className="text-muted" style={{ fontSize: '0.98rem' }}>
+                      <td className="text-muted" style={{ fontSize: '1.04rem' }}>
                         {BUFF_NAMES[r.key] || r.key}
                       </td>
                       <td>

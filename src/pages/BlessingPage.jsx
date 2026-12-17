@@ -123,11 +123,26 @@ const BlessingPage = () => {
     };
 
     return (
-        <div className="blessing-page fade-in-up" style={{ padding: '2rem', maxWidth: '1400px', margin: '0 auto' }}>
-
-            <header className="page-header" style={{ textAlign: 'center', marginBottom: '2rem' }}>
-                <h1 className="page-title"><Sparkles size={32} /> Blessing Analytics</h1>
-            </header>
+        <div className="blessing-page fade-in-up" style={{ padding: '4.5rem 2rem 2rem', maxWidth: '1400px', margin: '0 auto' }}>
+            <style>{`
+              @media (max-width: 768px) {
+                .blessing-page { padding: 0.75rem !important; }
+                .blessing-page .summary-stats {
+                  grid-template-columns: repeat(3, 1fr) !important;
+                  gap: 0.5rem !important;
+                }
+                .blessing-page .stat-card {
+                  padding: 0.7rem 0.5rem !important;
+                }
+                .blessing-page .stat-value {
+                  font-size: 1.15rem !important;
+                }
+                .blessing-page .stat-label {
+                  font-size: 0.65rem !important;
+                  letter-spacing: 0.3px !important;
+                }
+              }
+            `}</style>
 
             <div className="glass-select-container">
                 <select 

@@ -247,31 +247,25 @@ const CeremonyPage = () => {
   };
 
   return (
-    <div className="calc-page fade-in-up" style={{ maxWidth: '1400px', margin: '0 auto', paddingBottom: '4rem' }}>
-      <header className="page-header" style={{ marginBottom: '2rem' }}>
-        <h1 className="page-title" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem' }}>
-          <Crown size={32} color="#fbbf24" /> Ceremony Planner
-        </h1>
-        <p style={{ color: 'var(--text-dim)', marginTop: '0.5rem', textAlign: 'center' }}>
-          Smartly calculate and plan your tasks for the Ceremony event.
-        </p>
-      </header>
-
-      <div style={{ display: 'flex', gap: '2rem', flexWrap: 'wrap', alignItems: 'flex-start' }}>
+    <div className="calc-page fade-in-up" style={{ maxWidth: '1400px', margin: '0 auto', paddingTop: '4.5rem', paddingBottom: '4rem' }}>
+      <div style={{ display: 'flex', gap: '2.5rem', flexWrap: 'wrap', alignItems: 'flex-start' }}>
         
         {/* Sidebar Dashboard */}
-        <div className="card" style={{ 
+        <div className="card planner-panel" style={{ 
           flex: '1 1 350px',
           padding: '2rem', 
-          background: 'rgba(6, 8, 20, 0.58)', 
-          backdropFilter: 'blur(12px)',
-          WebkitBackdropFilter: 'blur(12px)',
+          background: 'rgba(6, 8, 20, 0.42)', 
+          backdropFilter: 'blur(8px)',
+          WebkitBackdropFilter: 'blur(8px)',
           borderRadius: '12px',
           border: '1px solid rgba(255,255,255,0.14)',
           boxShadow: '0 8px 32px rgba(0,0,0,0.7)',
           position: 'sticky',
-          top: '100px'
+          top: '80px'
         }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.25rem', fontSize: '1.15rem', fontWeight: 700, color: '#f8fafc' }}>
+            <Crown size={20} color="#fbbf24" /> Ceremony Planner
+          </div>
           
           <div style={{ marginBottom: '2rem' }}>
             <label style={{ display: 'block', color: '#9ca3af', marginBottom: '0.5rem', fontSize: '0.9rem', fontWeight: 600, textTransform: 'uppercase' }}>
@@ -337,12 +331,12 @@ const CeremonyPage = () => {
         </div>
 
         {/* Main Area */}
-        <div className="card" style={{ 
+        <div className="card planner-panel" style={{ 
           flex: '3 1 600px',
           padding: '2rem', 
-          background: 'rgba(6, 8, 20, 0.58)', 
-          backdropFilter: 'blur(12px)',
-          WebkitBackdropFilter: 'blur(12px)',
+          background: 'rgba(6, 8, 20, 0.42)', 
+          backdropFilter: 'blur(8px)',
+          WebkitBackdropFilter: 'blur(8px)',
           borderRadius: '12px',
           border: '1px solid rgba(255,255,255,0.14)',
           boxShadow: '0 8px 32px rgba(0,0,0,0.7)',

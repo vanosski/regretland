@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Wand2, Sparkles, Gem, Swords, Droplet, Crown, Ghost } from 'lucide-react';
+import { Wand2, Sparkles, Gem, Swords, Droplet, Crown, Ghost, Snowflake } from 'lucide-react';
 import './Home.css';
 
 const TOOLS = [
@@ -74,7 +74,7 @@ const TOOLS = [
     glow: 'rgba(16,185,129,0.8)',
     border: '1px solid rgba(16,185,129,0.4)',
     bgStyle: 'radial-gradient(circle at top left, rgba(239,68,68,0.18) 0%, transparent 55%), radial-gradient(circle at bottom right, rgba(16,185,129,0.20) 0%, transparent 55%), linear-gradient(135deg, rgba(10,18,24,0.9) 0%, rgba(16,24,20,0.9) 100%)',
-    icon: <span style={{ fontSize: '26px', lineHeight: 1 }}>🎄</span>
+    icon: <Snowflake size={28} />
   },
 ];
 

@@ -17,9 +17,9 @@ const CYAN = '#22d3ee';
 
 const panelStyle = {
   padding: '1.75rem',
-  background: 'rgba(8, 12, 24, 0.70)',
-  backdropFilter: 'blur(22px)',
-  WebkitBackdropFilter: 'blur(22px)',
+  background: 'rgba(6, 8, 20, 0.42)',
+  backdropFilter: 'blur(8px)',
+  WebkitBackdropFilter: 'blur(8px)',
   borderRadius: '14px',
   border: '1px solid rgba(224, 242, 254, 0.22)',
   boxShadow: '0 8px 32px rgba(0,0,0,0.72), inset 0 1px 0 rgba(255,255,255,0.12)',
@@ -147,7 +147,7 @@ const ChristmasPage = () => {
   const milestoneList = MILESTONES.filter((m) => String(m.scheme) === kdMode);
 
   return (
-    <div className="calc-page fade-in-up" style={{ maxWidth: '1400px', margin: '0 auto', paddingBottom: '4rem', position: 'relative' }}>
+    <div className="calc-page fade-in-up" style={{ maxWidth: '1400px', margin: '0 auto', paddingTop: '4.5rem', paddingBottom: '4rem', position: 'relative' }}>
       <style>{`
         @keyframes xmasSnow {
           0% { transform: translateY(-10vh) translateX(0px); }
@@ -180,29 +180,15 @@ const ChristmasPage = () => {
         ))}
       </div>
 
-      <header className="page-header" style={{ marginBottom: '2rem', position: 'relative', zIndex: 1 }}>
-        <h1
-          className="page-title"
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            gap: '0.6rem',
-            background: 'linear-gradient(90deg, #ef4444, #fbbf24, #10b981, #22d3ee)',
-            WebkitBackgroundClip: 'text',
-            WebkitTextFillColor: 'transparent',
-          }}
-        >
-          <Snowflake size={30} color={CYAN} /> Christmas Planner
-        </h1>
-        <p style={{ color: 'var(--text-dim)', marginTop: '0.5rem', textAlign: 'center' }}>
-          Based on 2025 Christmas
-        </p>
-      </header>
-
-      <div style={{ display: 'flex', gap: '2rem', flexWrap: 'wrap', alignItems: 'flex-start', position: 'relative', zIndex: 1 }}>
+      <div style={{ display: 'flex', gap: '2.5rem', flexWrap: 'wrap', alignItems: 'flex-start', position: 'relative', zIndex: 1 }}>
         {/* Left Sticky Dashboard */}
-        <aside className="card" style={{ ...panelStyle, flex: '1 1 340px', position: 'sticky', top: '100px' }}>
+        <aside className="card planner-panel" style={{ ...panelStyle, flex: '1 1 340px', position: 'sticky', top: '80px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1rem' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '1.15rem', fontWeight: 700, color: '#f8fafc' }}>
+              <Snowflake size={20} color={CYAN} /> Christmas Planner
+            </div>
+            <span style={{ fontSize: '0.75rem', color: '#94a3b8' }}>2025</span>
+          </div>
           <div style={{ marginBottom: '1.25rem' }}>
             <label
               style={{
@@ -216,59 +202,63 @@ const ChristmasPage = () => {
             >
               Target Milestone
             </label>
-            <div className="glass-select-container" style={{ margin: 0, width: '100%' }}>
-              <select
-                className="glass-select"
-                value={target}
-                onChange={(e) => setTarget(Number(e.target.value))}
-                style={{ width: '100%', padding: '0.7rem 1rem' }}
+            <div style={{ display: 'flex', gap: '0.6rem', alignItems: 'center' }}>
+              <div className="glass-select-container" style={{ margin: 0, flex: 1 }}>
+                <select
+                  className="glass-select"
+                  value={target}
+                  onChange={(e) => setTarget(Number(e.target.value))}
+                  style={{ width: '100%', padding: '0.65rem 1rem' }}
+                >
+                  {UNIQUE_SCORES.map((sc) => (
+                    <option key={sc} value={sc}>
+                      {sc.toLocaleString()} POINTS
+                    </option>
+                  ))}
+                </select>
+              </div>
+              <button
+                onClick={clearAll}
+                style={{
+                  padding: '0.65rem 0.95rem',
+                  borderRadius: '10px',
+                  fontSize: '0.82rem',
+                  fontWeight: 600,
+                  cursor: 'pointer',
+                  background: 'rgba(239, 68, 68, 0.14)',
+                  border: '1px solid rgba(239, 68, 68, 0.4)',
+                  color: CRIMSON,
+                  whiteSpace: 'nowrap',
+                }}
               >
-                {UNIQUE_SCORES.map((sc) => (
-                  <option key={sc} value={sc}>
-                    {sc.toLocaleString()} POINTS
-                  </option>
-                ))}
-              </select>
+                Clear All
+              </button>
             </div>
-          </div>
-
-          <div style={{ marginBottom: '1.25rem' }}>
-            <button
-              onClick={clearAll}
-              style={{
-                padding: '0.45rem 0.95rem',
-                borderRadius: '999px',
-                fontSize: '0.8rem',
-                fontWeight: 600,
-                cursor: 'pointer',
-                background: 'rgba(239, 68, 68, 0.12)',
-                border: '1px solid rgba(239, 68, 68, 0.4)',
-                color: CRIMSON,
-              }}
-            >
-              Clear All
-            </button>
           </div>
 
           {/* Lion Shards */}
-          <div style={{ marginBottom: '1rem', paddingTop: '1rem', borderTop: '1px solid rgba(255,255,255,0.1)' }}>
-            <div style={{ fontSize: '0.75rem', color: '#9ca3af', marginBottom: '0.4rem' }}>
-              8 shards = 1 Box (50 pts), max 1,600
-            </div>
-            <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', marginBottom: '0.75rem' }}>
-              <span style={{ fontSize: '0.85rem', color: '#d1d5db', whiteSpace: 'nowrap' }}>Lion Shards:</span>
-              <input
-                type="number"
-                min="0"
-                className="mini-input"
-                value={lionShards || ''}
-                placeholder="0"
-                onChange={(e) => setLionShards(Math.max(0, Number(e.target.value) || 0))}
-                style={{ width: '90px', padding: '0.4rem 0.6rem' }}
-              />
-              <span style={{ fontSize: '0.85rem', color: GOLD, fontWeight: 700 }}>
-                +{lionPts.toLocaleString()} pts
+          <div style={{ marginBottom: '0.9rem', paddingTop: '0.9rem', borderTop: '1px solid rgba(255,255,255,0.1)' }}>
+            <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.65rem' }}>
+              <span
+                title="8 shards = 1 Box (50 pts), max 1,600"
+                style={{ fontSize: '0.94rem', color: '#f1f5f9', fontWeight: 500, whiteSpace: 'nowrap', cursor: 'help', borderBottom: '1px dotted rgba(255,255,255,0.35)' }}
+              >
+                Lion Shards
               </span>
+              <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
+                <input
+                  type="number"
+                  min="0"
+                  className="mini-input"
+                  value={lionShards || ''}
+                  placeholder="0"
+                  onChange={(e) => setLionShards(Math.max(0, Number(e.target.value) || 0))}
+                  style={{ width: '82px', padding: '0.35rem 0.55rem' }}
+                />
+                <span style={{ fontSize: '0.88rem', color: GOLD, fontWeight: 700, whiteSpace: 'nowrap' }}>
+                  +{lionPts.toLocaleString()} pts
+                </span>
+              </div>
             </div>
 
             <div
@@ -277,45 +267,46 @@ const ChristmasPage = () => {
                 justifyContent: 'space-between',
                 alignItems: 'center',
                 padding: '0.85rem 1rem',
-                background: 'rgba(255,255,255,0.06)',
+                background: 'rgba(6, 8, 20, 0.72)',
                 borderRadius: '8px',
-                border: '1px solid rgba(255,255,255,0.12)',
+                border: '1px solid rgba(255,255,255,0.14)',
               }}
             >
-              <span style={{ color: '#d1d5db', fontSize: '0.88rem' }}>Tasks + Lion Shards</span>
-              <span style={{ color: CYAN, fontSize: '1.15rem', fontWeight: 700 }}>
+              <span style={{ color: '#e2e8f0', fontSize: '0.96rem', fontWeight: 500 }}>Tasks + Lion Shards</span>
+              <span style={{ color: CYAN, fontSize: '1.25rem', fontWeight: 700 }}>
                 +{(taskPts + lionPts).toLocaleString()} pts
               </span>
             </div>
           </div>
 
           {/* Gathering */}
-          <div style={{ marginBottom: '1rem', paddingTop: '1rem', borderTop: '1px solid rgba(255,255,255,0.1)' }}>
-            <div
-              style={{
-                color: '#9ca3af',
-                fontSize: '0.8rem',
-                fontWeight: 600,
-                textTransform: 'uppercase',
-                marginBottom: '0.35rem',
-              }}
-            >
-              Gathering (2h × 7d)
-            </div>
-            <div style={{ fontSize: '0.75rem', color: '#9ca3af', marginBottom: '0.5rem' }}>
-              Pick gift levels to gather per session (5 marches each, resets every 2h)
-            </div>
-            <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', marginBottom: '0.65rem' }}>
-              <span style={{ fontSize: '0.85rem', color: '#d1d5db', whiteSpace: 'nowrap' }}>Sessions/Day:</span>
-              <input
-                type="number"
-                min="0"
-                max="12"
-                className="mini-input"
-                value={gatherSessions}
-                onChange={(e) => setGatherSessions(Math.max(0, Math.min(12, Number(e.target.value) || 0)))}
-                style={{ width: '70px', padding: '0.4rem 0.6rem' }}
-              />
+          <div style={{ marginBottom: '0.9rem', paddingTop: '0.9rem', borderTop: '1px solid rgba(255,255,255,0.1)' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.6rem', gap: '0.5rem' }}>
+              <span
+                title="Pick gift levels to gather per session (5 marches each, resets every 2h)"
+                style={{
+                  color: '#e2e8f0',
+                  fontSize: '0.86rem',
+                  fontWeight: 700,
+                  textTransform: 'uppercase',
+                  cursor: 'help',
+                  borderBottom: '1px dotted rgba(255,255,255,0.35)',
+                }}
+              >
+                Gathering (2h × 7d)
+              </span>
+              <div style={{ display: 'flex', gap: '0.45rem', alignItems: 'center' }}>
+                <span style={{ fontSize: '0.88rem', color: '#f1f5f9', whiteSpace: 'nowrap' }}>Sessions/Day:</span>
+                <input
+                  type="number"
+                  min="0"
+                  max="12"
+                  className="mini-input"
+                  value={gatherSessions}
+                  onChange={(e) => setGatherSessions(Math.max(0, Math.min(12, Number(e.target.value) || 0)))}
+                  style={{ width: '64px', padding: '0.35rem 0.5rem' }}
+                />
+              </div>
             </div>
 
             <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap', marginBottom: '0.75rem' }}>
@@ -349,13 +340,13 @@ const ChristmasPage = () => {
                 justifyContent: 'space-between',
                 alignItems: 'center',
                 padding: '0.85rem 1rem',
-                background: 'rgba(255,255,255,0.06)',
+                background: 'rgba(6, 8, 20, 0.72)',
                 borderRadius: '8px',
-                border: '1px solid rgba(255,255,255,0.12)',
+                border: '1px solid rgba(255,255,255,0.14)',
               }}
             >
-              <span style={{ color: '#d1d5db', fontSize: '0.88rem' }}>Gathering Points (7d)</span>
-              <span style={{ color: EMERALD, fontSize: '1.15rem', fontWeight: 700 }}>
+              <span style={{ color: '#e2e8f0', fontSize: '0.96rem', fontWeight: 500 }}>Gathering Points (7d)</span>
+              <span style={{ color: EMERALD, fontSize: '1.25rem', fontWeight: 700 }}>
                 +{gatherPts.toLocaleString()} pts
               </span>
             </div>
@@ -369,16 +360,16 @@ const ChristmasPage = () => {
                 justifyContent: 'space-between',
                 alignItems: 'center',
                 padding: '0.85rem 1rem',
-                background: 'rgba(255,255,255,0.06)',
+                background: 'rgba(6, 8, 20, 0.72)',
                 borderRadius: '8px',
-                border: '1px solid rgba(255,255,255,0.12)',
+                border: '1px solid rgba(255,255,255,0.14)',
               }}
             >
               <div>
-                <div style={{ color: '#d1d5db', fontSize: '0.88rem' }}>Deficit (Monsters)</div>
-                <div style={{ color: '#6b7280', fontSize: '0.72rem' }}>Remaining pts from monster kills</div>
+                <div style={{ color: '#e2e8f0', fontSize: '0.96rem', fontWeight: 500 }}>Deficit (Monsters)</div>
+                <div style={{ color: '#94a3b8', fontSize: '0.8rem' }}>Remaining pts from monster kills</div>
               </div>
-              <span style={{ color: GOLD, fontSize: '1.15rem', fontWeight: 700 }}>
+              <span style={{ color: GOLD, fontSize: '1.25rem', fontWeight: 700 }}>
                 {deficit.toLocaleString()} pts
               </span>
             </div>
@@ -401,7 +392,7 @@ const ChristmasPage = () => {
             </div>
 
             <div>
-              <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.4rem', color: '#9ca3af', fontSize: '0.8rem' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.4rem', color: '#cbd5e1', fontSize: '0.88rem', fontWeight: 500 }}>
                 <span>Progress ({totalScore.toLocaleString()} / {target.toLocaleString()})</span>
                 <span>{progress.toFixed(1)}%</span>
               </div>
@@ -420,7 +411,7 @@ const ChristmasPage = () => {
         </aside>
 
         {/* Right Main Area */}
-        <main className="card" style={{ ...panelStyle, flex: '3 1 600px', minHeight: '600px' }}>
+        <main className="card planner-panel" style={{ ...panelStyle, flex: '3 1 600px', minHeight: '600px' }}>
           <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap', marginBottom: '1.5rem', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '1rem' }}>
             {DAYS.map((d) => {
               const isOn = activeTab === `day_${d}`;
@@ -545,26 +536,26 @@ const ChristmasPage = () => {
                       padding: '0.9rem 1.1rem',
                       borderRadius: '10px',
                       border: `1px solid ${isDone ? GOLD : 'rgba(251, 191, 36, 0.25)'}`,
-                      background: isDone ? 'rgba(251, 191, 36, 0.1)' : 'rgba(255,255,255,0.03)',
+                      background: isDone ? 'rgba(251, 191, 36, 0.14)' : 'rgba(6, 8, 20, 0.65)',
                       cursor: locked ? 'not-allowed' : 'pointer',
                       opacity: locked ? 0.55 : 1,
                       transition: 'all 0.15s ease',
                     }}
                   >
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem' }}>
-                      <div style={{ color: isDone ? GOLD : '#6b7280', display: 'flex' }}>
+                      <div style={{ color: isDone ? GOLD : '#94a3b8', display: 'flex' }}>
                         {isDone ? <CheckCircle2 size={20} /> : <Circle size={20} />}
                       </div>
                       <div>
-                        <div style={{ fontSize: '0.95rem', fontWeight: 600, color: '#f3f4f6' }}>{t.name}</div>
+                        <div style={{ fontSize: '1.02rem', fontWeight: 600, color: '#f8fafc' }}>{t.name}</div>
                         {locked && (
-                          <div style={{ fontSize: '0.78rem', color: '#9ca3af', marginTop: '2px' }}>
+                          <div style={{ fontSize: '0.84rem', color: '#cbd5e1', marginTop: '2px' }}>
                             (Calculated by amount of Lion Shards you entered)
                           </div>
                         )}
                       </div>
                     </div>
-                    <div style={{ fontSize: '0.88rem', fontWeight: 700, color: CYAN, whiteSpace: 'nowrap' }}>
+                    <div style={{ fontSize: '0.95rem', fontWeight: 700, color: CYAN, whiteSpace: 'nowrap' }}>
                       {t.limit ? `+${t.limit} ${t.item} (+${getTaskPts(t)} pts)` : 'Unlimited'}
                     </div>
                   </div>

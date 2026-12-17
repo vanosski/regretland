@@ -64,7 +64,18 @@ const GemsPage = () => {
   };
 
   return (
-    <div className="calc-page fade-in-up" style={{ maxWidth: '1200px', margin: '0 auto' }}>
+    <div className="calc-page fade-in-up gems-page" style={{ maxWidth: '1200px', margin: '0 auto' }}>
+      <style>{`
+        .gems-page .field-label { font-size: 1.02rem !important; }
+        .gems-page .field-select,
+        .gems-page .field-input { font-size: 1.15rem !important; }
+        .gems-page .btn-primary { font-size: 1.1rem !important; }
+        .gems-page .card {
+          background: rgba(6, 8, 20, 0.35) !important;
+          backdrop-filter: blur(8px) !important;
+          -webkit-backdrop-filter: blur(8px) !important;
+        }
+      `}</style>
       <div>
         <header className="page-header">
           <h1 className="page-title"><Gem size={32} /> Gem Calculator</h1>
@@ -117,7 +128,7 @@ const GemsPage = () => {
 
           {result && (
             <div className="result-card" style={{ marginTop: '2.5rem', paddingTop: '2.5rem', borderTop: '1px solid var(--border)' }}>
-              <h3 style={{ color: 'var(--primary)', marginBottom: '1.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem', textTransform: 'uppercase', fontSize: '1.2rem', letterSpacing: '1px' }}>
+              <h3 style={{ color: 'var(--primary)', marginBottom: '1.5rem', display: 'flex', alignItems: 'center', gap: '0.5rem', textTransform: 'uppercase', fontSize: '1.35rem', letterSpacing: '1px' }}>
                 <Gem size={24} /> {GEM_LABELS[result.gemType]} &nbsp;|&nbsp; Lv {result.currentLevel} → Lv {result.desiredLevel}
               </h3>
               {result.toBuy === 0 ? (
@@ -127,13 +138,13 @@ const GemsPage = () => {
               ) : (
                 <div className="summary-stats" style={{ marginBottom: 0 }}>
                   <div className="stat-card">
-                    <div className="stat-value">{result.toBuy.toLocaleString()}</div>
-                    <div className="stat-label">Lvl 1 Gems to Buy</div>
+                    <div className="stat-value" style={{ fontSize: '2.2rem' }}>{result.toBuy.toLocaleString()}</div>
+                    <div className="stat-label" style={{ fontSize: '1rem' }}>Lvl 1 Gems to Buy</div>
                   </div>
 
                   <div className="stat-card" style={{ borderLeftColor: 'var(--secondary)' }}>
-                    <div className="stat-value" style={{ color: 'var(--secondary)' }}>{result.totalCost.toLocaleString()}</div>
-                    <div className="stat-label">Estimated Cost (Coins)</div>
+                    <div className="stat-value" style={{ color: 'var(--secondary)', fontSize: '2.2rem' }}>{result.totalCost.toLocaleString()}</div>
+                    <div className="stat-label" style={{ fontSize: '1rem' }}>Estimated Cost (Coins)</div>
                   </div>
                 </div>
               )}

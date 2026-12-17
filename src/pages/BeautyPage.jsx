@@ -31,7 +31,7 @@ const BeautyPage = () => {
         const img = BEAUTY_BG[activeTab];
         if (img) {
             document.body.style.backgroundImage = `
-                linear-gradient(to bottom, rgba(8,11,20,0.55) 0%, rgba(8,11,20,0.80) 55%, rgba(8,11,20,0.97) 100%),
+                linear-gradient(to bottom, rgba(8,11,20,0.35) 0%, rgba(8,11,20,0.55) 55%, rgba(8,11,20,0.80) 100%),
                 url(${img})
             `;
             document.body.style.backgroundSize = 'cover';
@@ -68,12 +68,12 @@ const BeautyPage = () => {
         ];
 
         return (
-            <div key={dress.id} className="dress-section">
+            <div key={dress.id} className="dress-section planner-panel">
                 <div className="dress-header">
                     <h2>{dress.name}</h2>
                 </div>
                 <div className="table-container" style={{ maxHeight: 'none' }}>
-                    <table>
+                    <table style={{ fontSize: '1.05rem' }}>
                         <thead>
                             <tr>
                                 <th>Stat / Upgrade Cost</th>
