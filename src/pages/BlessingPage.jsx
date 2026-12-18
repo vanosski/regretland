@@ -26,7 +26,7 @@ ChartJS.register(
 const BlessingPage = () => {
     useEffect(() => {
         document.body.style.backgroundImage = `
-            linear-gradient(to bottom, rgba(8,11,20,0.60) 0%, rgba(8,11,20,0.85) 50%, rgba(8,11,20,0.98) 100%),
+            linear-gradient(to bottom, rgba(8,11,20,0.28) 0%, rgba(8,11,20,0.48) 55%, rgba(8,11,20,0.74) 100%),
             url('/blessing_banner.webp')
         `;
         document.body.style.backgroundSize = 'cover';
@@ -140,6 +140,9 @@ const BlessingPage = () => {
                 .blessing-page .stat-label {
                   font-size: 0.65rem !important;
                   letter-spacing: 0.3px !important;
+                }
+                .blessing-page .chart-container {
+                  height: 280px !important;
                 }
               }
             `}</style>

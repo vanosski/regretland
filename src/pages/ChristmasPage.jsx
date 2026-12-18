@@ -158,6 +158,18 @@ const ChristmasPage = () => {
           0%, 100% { opacity: 0.45; transform: scale(0.92); }
           50% { opacity: 1; transform: scale(1.15); }
         }
+        .xmas-panel {
+          background: rgba(6, 8, 20, 0.50) !important;
+          backdrop-filter: blur(8px) !important;
+          -webkit-backdrop-filter: blur(8px) !important;
+        }
+        @media (min-width: 769px) {
+          .xmas-panel {
+            background: rgba(6, 8, 20, 0.24) !important;
+            backdrop-filter: blur(4px) !important;
+            -webkit-backdrop-filter: blur(4px) !important;
+          }
+        }
       `}</style>
 
       {/* Falling Snow */}
@@ -182,7 +194,7 @@ const ChristmasPage = () => {
 
       <div style={{ display: 'flex', gap: '2.5rem', flexWrap: 'wrap', alignItems: 'flex-start', position: 'relative', zIndex: 1 }}>
         {/* Left Sticky Dashboard */}
-        <aside className="card planner-panel" style={{ ...panelStyle, flex: '1 1 340px', position: 'sticky', top: '80px' }}>
+        <aside className="card planner-panel xmas-panel" style={{ ...panelStyle, flex: '1 1 340px', position: 'sticky', top: '80px' }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1rem' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '1.15rem', fontWeight: 700, color: '#f8fafc' }}>
               <Snowflake size={20} color={CYAN} /> Christmas Planner
@@ -241,7 +253,7 @@ const ChristmasPage = () => {
             <div style={{ display: 'flex', gap: '0.5rem', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.65rem' }}>
               <span
                 title="8 shards = 1 Box (50 pts), max 1,600"
-                style={{ fontSize: '0.94rem', color: '#f1f5f9', fontWeight: 500, whiteSpace: 'nowrap', cursor: 'help', borderBottom: '1px dotted rgba(255,255,255,0.35)' }}
+                style={{ fontSize: '1.04rem', color: '#f1f5f9', fontWeight: 600, whiteSpace: 'nowrap', cursor: 'help', borderBottom: '1px dotted rgba(255,255,255,0.35)' }}
               >
                 Lion Shards
               </span>
@@ -272,8 +284,8 @@ const ChristmasPage = () => {
                 border: '1px solid rgba(255,255,255,0.14)',
               }}
             >
-              <span style={{ color: '#e2e8f0', fontSize: '0.96rem', fontWeight: 500 }}>Tasks + Lion Shards</span>
-              <span style={{ color: CYAN, fontSize: '1.25rem', fontWeight: 700 }}>
+              <span style={{ color: '#e2e8f0', fontSize: '1.05rem', fontWeight: 600 }}>Tasks + Lion Shards</span>
+              <span style={{ color: CYAN, fontSize: '1.35rem', fontWeight: 700 }}>
                 +{(taskPts + lionPts).toLocaleString()} pts
               </span>
             </div>
@@ -286,7 +298,7 @@ const ChristmasPage = () => {
                 title="Pick gift levels to gather per session (5 marches each, resets every 2h)"
                 style={{
                   color: '#e2e8f0',
-                  fontSize: '0.86rem',
+                  fontSize: '0.96rem',
                   fontWeight: 700,
                   textTransform: 'uppercase',
                   cursor: 'help',
@@ -318,9 +330,9 @@ const ChristmasPage = () => {
                     key={n.id}
                     onClick={() => toggleWave(lv)}
                     style={{
-                      padding: '0.35rem 0.7rem',
+                      padding: '0.4rem 0.78rem',
                       borderRadius: '999px',
-                      fontSize: '0.78rem',
+                      fontSize: '0.88rem',
                       fontWeight: 600,
                       cursor: 'pointer',
                       background: on ? 'rgba(251, 191, 36, 0.14)' : 'rgba(255,255,255,0.05)',
@@ -345,8 +357,8 @@ const ChristmasPage = () => {
                 border: '1px solid rgba(255,255,255,0.14)',
               }}
             >
-              <span style={{ color: '#e2e8f0', fontSize: '0.96rem', fontWeight: 500 }}>Gathering Points (7d)</span>
-              <span style={{ color: EMERALD, fontSize: '1.25rem', fontWeight: 700 }}>
+              <span style={{ color: '#e2e8f0', fontSize: '1.05rem', fontWeight: 600 }}>Gathering Points (7d)</span>
+              <span style={{ color: EMERALD, fontSize: '1.35rem', fontWeight: 700 }}>
                 +{gatherPts.toLocaleString()} pts
               </span>
             </div>
@@ -366,10 +378,10 @@ const ChristmasPage = () => {
               }}
             >
               <div>
-                <div style={{ color: '#e2e8f0', fontSize: '0.96rem', fontWeight: 500 }}>Deficit (Monsters)</div>
-                <div style={{ color: '#94a3b8', fontSize: '0.8rem' }}>Remaining pts from monster kills</div>
+                <div style={{ color: '#e2e8f0', fontSize: '1.05rem', fontWeight: 600 }}>Deficit (Monsters)</div>
+                <div style={{ color: '#94a3b8', fontSize: '0.86rem' }}>Remaining pts from monster kills</div>
               </div>
-              <span style={{ color: GOLD, fontSize: '1.25rem', fontWeight: 700 }}>
+              <span style={{ color: GOLD, fontSize: '1.35rem', fontWeight: 700 }}>
                 {deficit.toLocaleString()} pts
               </span>
             </div>
@@ -385,14 +397,14 @@ const ChristmasPage = () => {
                 border: '1px solid rgba(251, 191, 36, 0.45)',
               }}
             >
-              <span style={{ color: '#f3f4f6', fontSize: '0.9rem', fontWeight: 600 }}>Monster Pts / Day (7d)</span>
-              <span style={{ color: GOLD, fontSize: '1.3rem', fontWeight: 800 }}>
+              <span style={{ color: '#f3f4f6', fontSize: '1.05rem', fontWeight: 600 }}>Monster Pts / Day (7d)</span>
+              <span style={{ color: GOLD, fontSize: '1.4rem', fontWeight: 800 }}>
                 {monsterPerDay.toLocaleString()} / day
               </span>
             </div>
 
             <div>
-              <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.4rem', color: '#cbd5e1', fontSize: '0.88rem', fontWeight: 500 }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.4rem', color: '#cbd5e1', fontSize: '0.96rem', fontWeight: 600 }}>
                 <span>Progress ({totalScore.toLocaleString()} / {target.toLocaleString()})</span>
                 <span>{progress.toFixed(1)}%</span>
               </div>
@@ -411,7 +423,7 @@ const ChristmasPage = () => {
         </aside>
 
         {/* Right Main Area */}
-        <main className="card planner-panel" style={{ ...panelStyle, flex: '3 1 600px', minHeight: '600px' }}>
+        <main className="card planner-panel xmas-panel" style={{ ...panelStyle, flex: '3 1 600px', minHeight: '600px' }}>
           <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap', marginBottom: '1.5rem', borderBottom: '1px solid rgba(255,255,255,0.1)', paddingBottom: '1rem' }}>
             {DAYS.map((d) => {
               const isOn = activeTab === `day_${d}`;
