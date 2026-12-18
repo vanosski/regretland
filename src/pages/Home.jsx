@@ -5,7 +5,7 @@ import './Home.css';
 
 const TOOLS = [
   {
-    title: 'Beauty Manor',
+    title: 'Beauty',
     to: '/beauty',
     color: '#f472b6',
     glow: 'rgba(244,114,182,0.8)',
@@ -14,7 +14,7 @@ const TOOLS = [
     icon: <Wand2 size={28} />
   },
   {
-    title: 'Blessing Analytics',
+    title: 'Blessing',
     to: '/blessing',
     color: '#22d3ee',
     glow: 'rgba(34,211,238,0.8)',
@@ -23,7 +23,7 @@ const TOOLS = [
     icon: <Sparkles size={28} />
   },
   {
-    title: 'Gem Calculator',
+    title: 'Gems',
     to: '/gems',
     color: '#a78bfa',
     glow: 'rgba(167,139,250,0.8)',
@@ -32,7 +32,7 @@ const TOOLS = [
     icon: <Gem size={28} />
   },
   {
-    title: 'Glory Calculator',
+    title: 'Glory',
     to: '/glory',
     color: '#fbbf24',
     glow: 'rgba(251,191,36,0.8)',
@@ -41,7 +41,7 @@ const TOOLS = [
     icon: <Swords size={28} />
   },
   {
-    title: 'Echo Upgrades',
+    title: 'Echo',
     to: '/echo',
     color: '#10b981',
     glow: 'rgba(16,185,129,0.8)',
@@ -50,7 +50,7 @@ const TOOLS = [
     icon: <Droplet size={28} />
   },
   {
-    title: 'Ceremony Planner',
+    title: 'Ceremony',
     to: '/ceremony',
     color: '#f97316',
     glow: 'rgba(249,115,22,0.8)',
@@ -59,7 +59,7 @@ const TOOLS = [
     icon: <Crown size={28} />
   },
   {
-    title: 'Halloween Planner',
+    title: 'Halloween',
     to: '/halloween',
     color: '#a78bfa',
     glow: 'rgba(167,139,250,0.8)',
@@ -68,7 +68,7 @@ const TOOLS = [
     icon: <Ghost size={28} />
   },
   {
-    title: 'Christmas Planner',
+    title: 'Christmas',
     to: '/christmas',
     color: '#10b981',
     glow: 'rgba(16,185,129,0.8)',
@@ -188,10 +188,7 @@ export default function Home() {
                   background: t.bgStyle
                 }}
               >
-                <div className="htb-content">
-                  <div className="htb-icon" style={{ color: t.color }}>
-                    {t.icon}
-                  </div>
+                <div className="htb-content" style={{ justifyContent: 'center' }}>
                   <h3 className="htb-title">
                     {t.title}
                   </h3>
