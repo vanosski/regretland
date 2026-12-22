@@ -47,16 +47,26 @@ const readStorage = (key, fallback) => {
 
 const ChristmasPage = () => {
   useEffect(() => {
-    document.body.style.backgroundImage = `
-      linear-gradient(to bottom, rgba(8,11,20,0.42) 0%, rgba(8,11,20,0.65) 55%, rgba(8,11,20,0.88) 100%),
-      url('/christmas_side.png')
-    `;
+    const updateBg = () => {
+      const isWide = window.innerWidth >= 769;
+      document.body.style.backgroundImage = `
+        linear-gradient(to bottom, rgba(8,11,20,0.42) 0%, rgba(8,11,20,0.65) 55%, rgba(8,11,20,0.88) 100%),
+        url('${isWide ? '/christmas_wide.jpg' : '/christmas_side.png'}')
+      `;
+    };
+    updateBg();
+    window.addEventListener('resize', updateBg);
     document.body.style.backgroundSize = 'cover';
+    document.body.style.backgroundRepeat = 'no-repeat';
+    document.body.style.backgroundColor = '#06080f';
     document.body.style.backgroundPosition = 'center top';
     document.body.style.backgroundAttachment = 'fixed';
     return () => {
+      window.removeEventListener('resize', updateBg);
       document.body.style.backgroundImage = '';
       document.body.style.backgroundSize = '';
+      document.body.style.backgroundRepeat = '';
+      document.body.style.backgroundColor = '';
       document.body.style.backgroundPosition = '';
       document.body.style.backgroundAttachment = '';
     };
@@ -147,7 +157,7 @@ const ChristmasPage = () => {
   const milestoneList = MILESTONES.filter((m) => String(m.scheme) === kdMode);
 
   return (
-    <div className="calc-page fade-in-up" style={{ maxWidth: '1400px', margin: '0 auto', paddingTop: '4.5rem', paddingBottom: '4rem', position: 'relative' }}>
+    <div className="calc-page fade-in-up xmas-page" style={{ maxWidth: '1400px', margin: '0 auto', paddingTop: '22rem', paddingBottom: '4rem', position: 'relative' }}>
       <style>{`
         @keyframes xmasSnow {
           0% { transform: translateY(-10vh) translateX(0px); }
@@ -159,15 +169,18 @@ const ChristmasPage = () => {
           50% { opacity: 1; transform: scale(1.15); }
         }
         .xmas-panel {
-          background: rgba(6, 8, 20, 0.50) !important;
-          backdrop-filter: blur(8px) !important;
-          -webkit-backdrop-filter: blur(8px) !important;
+          background: rgba(6, 8, 20, 0.78) !important;
+          backdrop-filter: blur(12px) !important;
+          -webkit-backdrop-filter: blur(12px) !important;
+        }
+        @media (max-width: 768px) {
+          .xmas-page { padding-top: 28rem !important; }
         }
         @media (min-width: 769px) {
           .xmas-panel {
-            background: rgba(6, 8, 20, 0.24) !important;
-            backdrop-filter: blur(4px) !important;
-            -webkit-backdrop-filter: blur(4px) !important;
+            background: rgba(6, 8, 20, 0.68) !important;
+            backdrop-filter: blur(10px) !important;
+            -webkit-backdrop-filter: blur(10px) !important;
           }
         }
       `}</style>
