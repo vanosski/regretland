@@ -376,7 +376,7 @@ td {
   color: var(--text); font-size: 0.95rem; font-weight: 500;
   background: rgba(6, 8, 20, 0.65);
 }
-tbody tr:hover td { background: rgba(34,211,238,0.04); }
+
 .highlight { color: var(--gold); font-weight: 700; }
 tfoot td { background: rgba(34,211,238,0.06); font-weight: 700; border-top: 1px solid rgba(34,211,238,0.2); color: var(--cyan); }
 
@@ -743,7 +743,7 @@ tfoot td { background: rgba(34,211,238,0.06); font-weight: 700; border-top: 1px 
     position: absolute;
     top: 100%;
     left: 0;
-    background: rgba(8, 11, 20, 0.98);
+    background: rgba(8, 11, 20, 0.85);
     backdrop-filter: blur(16px);
     border-top: 1px solid var(--glass-border);
     padding: 1rem;

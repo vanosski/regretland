@@ -251,7 +251,7 @@ const GloryPage = () => {
   return (
     <div className="calc-page fade-in-up" style={{ maxWidth: '1200px', margin: '0 auto', paddingTop: '4.5rem' }}>
       <div>
-        <div className="card" style={{ padding: '1.5rem', background: 'rgba(6, 8, 20, 0.14)', backdropFilter: 'blur(3px)', WebkitBackdropFilter: 'blur(3px)' }}>
+        <div className="card" style={{ padding: '1.5rem', background: 'rgba(6, 8, 20, 0.55)', backdropFilter: 'blur(8px)', WebkitBackdropFilter: 'blur(8px)' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.25rem', fontSize: '1.15rem', fontWeight: 700, color: '#f8fafc' }}>
             <Swords size={20} color="#22d3ee" /> Glory Calculator
           </div>

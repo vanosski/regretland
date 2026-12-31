@@ -1,0 +1,1021 @@
+Building,Category,Level,Glory_Badge_Cost,Cumulative_Cost,Add_Power,Stat_1,Stat_1_Value,Stat_2,Stat_2_Value
+Castle,Glory Level,1,109,109,1483,Infantry Health,0.50%,Infantry Defense,0.50%
+Castle,Glory Level,2,112,221,1524,Infantry Health,1.50%,Infantry Defense,1.50%
+Castle,Glory Level,3,114,335,1551,Infantry Health,2.50%,Infantry Defense,2.50%
+Castle,Glory Level,4,117,452,1592,Infantry Health,3.50%,Infantry Defense,3.50%
+Castle,Glory Level,5,120,572,1633,Infantry Health,4.50%,Infantry Defense,4.50%
+Castle,Glory Level,6,355,927,4829,Infantry Health,6.00%,Infantry Defense,6.00%
+Castle,Glory Level,7,364,1291,4952,Infantry Health,7.50%,Infantry Defense,7.50%
+Castle,Glory Level,8,373,1664,5074,Infantry Health,9.00%,Infantry Defense,9.00%
+Castle,Glory Level,9,383,2047,5210,Infantry Health,10.50%,Infantry Defense,10.50%
+Castle,Glory Level,10,392,2439,5333,Infantry Health,12.00%,Infantry Defense,12.00%
+Castle,Glory Level,11,1078,3517,14664,Infantry Health,14.00%,Infantry Defense,14.00%
+Castle,Glory Level,12,1106,4623,15045,Infantry Health,16.00%,Infantry Defense,16.00%
+Castle,Glory Level,13,1134,5757,15425,Infantry Health,18.00%,Infantry Defense,18.00%
+Castle,Glory Level,14,1163,6920,15820,Infantry Health,20.00%,Infantry Defense,20.00%
+Castle,Glory Level,15,1191,8111,16201,Infantry Health,22.00%,Infantry Defense,22.00%
+Castle,Glory Level,16,1848,9959,25137,Infantry Health,24.50%,Infantry Defense,24.50%
+Castle,Glory Level,17,1896,11855,25790,Infantry Health,27.00%,Infantry Defense,27.00%
+Castle,Glory Level,18,1944,13799,26443,Infantry Health,29.50%,Infantry Defense,29.50%
+Castle,Glory Level,19,1993,15792,27110,Infantry Health,32.00%,Infantry Defense,32.00%
+Castle,Glory Level,20,2041,17833,27763,Infantry Health,34.50%,Infantry Defense,34.50%
+Castle,Glory Level,21,2926,20759,39801,Infantry Health,37.50%,Infantry Defense,37.50%
+Castle,Glory Level,22,3002,23761,40834,Infantry Health,40.50%,Infantry Defense,40.50%
+Castle,Glory Level,23,3078,26839,41868,Infantry Health,43.50%,Infantry Defense,43.50%
+Castle,Glory Level,24,3155,29994,42915,Infantry Health,46.50%,Infantry Defense,46.50%
+Castle,Glory Level,25,3231,33225,43949,Infantry Health,49.50%,Infantry Defense,49.50%
+Castle,Glory Level,26,3850,37075,52369,Infantry Health,53.00%,Infantry Defense,53.00%
+Castle,Glory Level,27,3950,41025,53729,Infantry Health,56.50%,Infantry Defense,56.50%
+Castle,Glory Level,28,4050,45075,55089,Infantry Health,60.00%,Infantry Defense,60.00%
+Castle,Glory Level,29,4151,49226,56463,Infantry Health,63.50%,Infantry Defense,63.50%
+Castle,Glory Level,30,4251,53477,57823,Infantry Health,67.00%,Infantry Defense,67.00%
+Castle,Glory Level,31,4312,57789,58653,Infantry Health,71.00%,Infantry Defense,71.00%
+Castle,Glory Level,32,4424,62213,60177,Infantry Health,75.00%,Infantry Defense,75.00%
+Castle,Glory Level,33,4536,66749,61700,Infantry Health,79.00%,Infantry Defense,79.00%
+Castle,Glory Level,34,4649,71398,63237,Infantry Health,83.00%,Infantry Defense,83.00%
+Castle,Glory Level,35,4761,76159,64761,Infantry Health,87.00%,Infantry Defense,87.00%
+Castle,Glory Level,36,4774,80933,64937,Infantry Health,91.50%,Infantry Defense,91.50%
+Castle,Glory Level,37,4898,85831,66624,Infantry Health,96.00%,Infantry Defense,96.00%
+Castle,Glory Level,38,5022,90853,68311,Infantry Health,100.50%,Infantry Defense,100.50%
+Castle,Glory Level,39,5147,96000,70011,Infantry Health,105.00%,Infantry Defense,105.00%
+Castle,Glory Level,40,5271,101271,71698,Infantry Health,109.50%,Infantry Defense,109.50%
+Castle,Glory Level,41,5390,106661,73316,Infantry Health,114.50%,Infantry Defense,114.50%
+Castle,Glory Level,42,5530,112191,75221,Infantry Health,119.50%,Infantry Defense,119.50%
+Castle,Glory Level,43,5670,117861,77125,Infantry Health,124.50%,Infantry Defense,124.50%
+Castle,Glory Level,44,5811,123672,79043,Infantry Health,129.50%,Infantry Defense,129.50%
+Castle,Glory Level,45,5951,129623,80947,Infantry Health,134.50%,Infantry Defense,134.50%
+Castle,Glory Level,46,6160,135783,83790,Infantry Health,140.00%,Infantry Defense,140.00%
+Castle,Glory Level,47,6320,142103,85966,Infantry Health,145.50%,Infantry Defense,145.50%
+Castle,Glory Level,48,6480,148583,88143,Infantry Health,151.00%,Infantry Defense,151.00%
+Castle,Glory Level,49,6640,155223,90333,Infantry Health,156.50%,Infantry Defense,156.50%
+Castle,Glory Level,50,6800,162023,92509,Infantry Health,162.00%,Infantry Defense,162.00%
+Castle,Glory Star,1,5296,5296,72037,Troop Protection Blessing,0.96%,,
+Castle,Glory Star,2,8084,13380,109967,Troop Protection Blessing,2.40%,,
+Castle,Glory Star,3,8305,21685,112966,Troop Protection Blessing,3.84%,,
+Castle,Glory Star,4,11600,33285,157794,Troop Protection Blessing,5.76%,,
+Castle,Glory Star,5,12180,45465,165684,Troop Protection Blessing,7.68%,,
+Castle,Glory Star,6,24858,70323,338131,Troop Protection Blessing,11.52%,,
+Castle,Glory Star,7,38064,108387,517763,Troop Protection Blessing,17.28%,,
+Castle,Glory Star,8,64485,172872,877152,Troop Protection Blessing,25.92%,,
+Castle,Glory Star,9,89323,262195,1215017,Troop Protection Blessing,36.48%,,
+Castle,Glory Star,10,121804,383999,1656842,Troop Protection Blessing,48.00%,,
+Wall,Glory Level,1,81,81,1099,Infantry Damage,0.40%,Infantry Damage Received,-0.40%
+Wall,Glory Level,2,83,164,1129,Infantry Damage,0.80%,Infantry Damage Received,-0.80%
+Wall,Glory Level,3,85,249,1149,Infantry Damage,1.20%,Infantry Damage Received,-1.20%
+Wall,Glory Level,4,87,336,1179,Infantry Damage,1.60%,Infantry Damage Received,-1.60%
+Wall,Glory Level,5,89,425,1210,Infantry Damage,2.00%,Infantry Damage Received,-2.00%
+Wall,Glory Level,6,263,688,3577,Infantry Damage,2.70%,Infantry Damage Received,-2.70%
+Wall,Glory Level,7,270,958,3668,Infantry Damage,3.40%,Infantry Damage Received,-3.40%
+Wall,Glory Level,8,277,1235,3759,Infantry Damage,4.10%,Infantry Damage Received,-4.10%
+Wall,Glory Level,9,284,1519,3859,Infantry Damage,4.80%,Infantry Damage Received,-4.80%
+Wall,Glory Level,10,291,1810,3950,Infantry Damage,5.50%,Infantry Damage Received,-5.50%
+Wall,Glory Level,11,799,2609,10862,Infantry Damage,6.50%,Infantry Damage Received,-6.50%
+Wall,Glory Level,12,820,3429,11144,Infantry Damage,7.50%,Infantry Damage Received,-7.50%
+Wall,Glory Level,13,840,4269,11426,Infantry Damage,8.50%,Infantry Damage Received,-8.50%
+Wall,Glory Level,14,862,5131,11719,Infantry Damage,9.50%,Infantry Damage Received,-9.50%
+Wall,Glory Level,15,883,6014,12001,Infantry Damage,10.50%,Infantry Damage Received,-10.50%
+Wall,Glory Level,16,1369,7383,18620,Infantry Damage,11.80%,Infantry Damage Received,-11.80%
+Wall,Glory Level,17,1405,8788,19104,Infantry Damage,13.10%,Infantry Damage Received,-13.10%
+Wall,Glory Level,18,1440,10228,19588,Infantry Damage,14.40%,Infantry Damage Received,-14.40%
+Wall,Glory Level,19,1477,11705,20081,Infantry Damage,15.70%,Infantry Damage Received,-15.70%
+Wall,Glory Level,20,1512,13217,20565,Infantry Damage,17.00%,Infantry Damage Received,-17.00%
+Wall,Glory Level,21,2168,15385,29482,Infantry Damage,18.60%,Infantry Damage Received,-18.60%
+Wall,Glory Level,22,2224,17609,30248,Infantry Damage,20.20%,Infantry Damage Received,-20.20%
+Wall,Glory Level,23,2280,19889,31013,Infantry Damage,21.80%,Infantry Damage Received,-21.80%
+Wall,Glory Level,24,2337,22226,31789,Infantry Damage,23.40%,Infantry Damage Received,-23.40%
+Wall,Glory Level,25,2393,24619,32555,Infantry Damage,25.00%,Infantry Damage Received,-25.00%
+Wall,Glory Level,26,2852,27471,38792,Infantry Damage,26.90%,Infantry Damage Received,-26.90%
+Wall,Glory Level,27,2926,30397,39800,Infantry Damage,28.80%,Infantry Damage Received,-28.80%
+Wall,Glory Level,28,3000,33397,40807,Infantry Damage,30.70%,Infantry Damage Received,-30.70%
+Wall,Glory Level,29,3075,36472,41825,Infantry Damage,32.60%,Infantry Damage Received,-32.60%
+Wall,Glory Level,30,3149,39621,42832,Infantry Damage,34.50%,Infantry Damage Received,-34.50%
+Wall,Glory Level,31,3194,42815,43447,Infantry Damage,36.70%,Infantry Damage Received,-36.70%
+Wall,Glory Level,32,3277,46092,44575,Infantry Damage,38.90%,Infantry Damage Received,-38.90%
+Wall,Glory Level,33,3360,49452,45704,Infantry Damage,41.10%,Infantry Damage Received,-41.10%
+Wall,Glory Level,34,3444,52896,46842,Infantry Damage,43.30%,Infantry Damage Received,-43.30%
+Wall,Glory Level,35,3527,56423,47971,Infantry Damage,45.50%,Infantry Damage Received,-45.50%
+Wall,Glory Level,36,3536,59959,48102,Infantry Damage,48.00%,Infantry Damage Received,-48.00%
+Wall,Glory Level,37,3628,63587,49351,Infantry Damage,50.50%,Infantry Damage Received,-50.50%
+Wall,Glory Level,38,3720,67307,50601,Infantry Damage,53.00%,Infantry Damage Received,-53.00%
+Wall,Glory Level,39,3813,71120,51860,Infantry Damage,55.50%,Infantry Damage Received,-55.50%
+Wall,Glory Level,40,3904,75024,53110,Infantry Damage,58.00%,Infantry Damage Received,-58.00%
+Wall,Glory Level,41,3992,79016,54309,Infantry Damage,60.80%,Infantry Damage Received,-60.80%
+Wall,Glory Level,42,4096,83112,55719,Infantry Damage,63.60%,Infantry Damage Received,-63.60%
+Wall,Glory Level,43,4200,87312,57130,Infantry Damage,66.40%,Infantry Damage Received,-66.40%
+Wall,Glory Level,44,4304,91616,58550,Infantry Damage,69.20%,Infantry Damage Received,-69.20%
+Wall,Glory Level,45,4408,96024,59961,Infantry Damage,72.00%,Infantry Damage Received,-72.00%
+Wall,Glory Level,46,4563,100587,62067,Infantry Damage,75.10%,Infantry Damage Received,-75.10%
+Wall,Glory Level,47,4681,105268,63679,Infantry Damage,78.20%,Infantry Damage Received,-78.20%
+Wall,Glory Level,48,4800,110068,65291,Infantry Damage,81.30%,Infantry Damage Received,-81.30%
+Wall,Glory Level,49,4919,114987,66913,Infantry Damage,84.40%,Infantry Damage Received,-84.40%
+Wall,Glory Level,50,5038,120025,68525,Infantry Damage,87.50%,Infantry Damage Received,-87.50%
+Wall,Glory Star,1,5296,5296,72037,Troop Protection Blessing,0.96%,,
+Wall,Glory Star,2,8084,13380,109967,Troop Protection Blessing,2.40%,,
+Wall,Glory Star,3,8305,21685,112966,Troop Protection Blessing,3.84%,,
+Wall,Glory Star,4,11600,33285,157794,Troop Protection Blessing,5.76%,,
+Wall,Glory Star,5,12180,45465,165684,Troop Protection Blessing,7.68%,,
+Wall,Glory Star,6,24858,70323,338131,Troop Protection Blessing,11.52%,,
+Wall,Glory Star,7,38064,108387,517763,Troop Protection Blessing,17.28%,,
+Wall,Glory Star,8,64485,172872,877152,Troop Protection Blessing,25.92%,,
+Wall,Glory Star,9,89323,262195,1215017,Troop Protection Blessing,36.48%,,
+Wall,Glory Star,10,121804,383999,1656842,Troop Protection Blessing,48.00%,,
+Storehouse,Glory Level,1,81,81,1099,Siege Damage,0.40%,Siege Damage Received,-0.40%
+Storehouse,Glory Level,2,83,164,1129,Siege Damage,0.80%,Siege Damage Received,-0.80%
+Storehouse,Glory Level,3,85,249,1149,Siege Damage,1.20%,Siege Damage Received,-1.20%
+Storehouse,Glory Level,4,87,336,1179,Siege Damage,1.60%,Siege Damage Received,-1.60%
+Storehouse,Glory Level,5,89,425,1210,Siege Damage,2.00%,Siege Damage Received,-2.00%
+Storehouse,Glory Level,6,263,688,3577,Siege Damage,2.70%,Siege Damage Received,-2.70%
+Storehouse,Glory Level,7,270,958,3668,Siege Damage,3.40%,Siege Damage Received,-3.40%
+Storehouse,Glory Level,8,277,1235,3759,Siege Damage,4.10%,Siege Damage Received,-4.10%
+Storehouse,Glory Level,9,284,1519,3859,Siege Damage,4.80%,Siege Damage Received,-4.80%
+Storehouse,Glory Level,10,291,1810,3950,Siege Damage,5.50%,Siege Damage Received,-5.50%
+Storehouse,Glory Level,11,799,2609,10862,Siege Damage,6.50%,Siege Damage Received,-6.50%
+Storehouse,Glory Level,12,820,3429,11144,Siege Damage,7.50%,Siege Damage Received,-7.50%
+Storehouse,Glory Level,13,840,4269,11426,Siege Damage,8.50%,Siege Damage Received,-8.50%
+Storehouse,Glory Level,14,862,5131,11719,Siege Damage,9.50%,Siege Damage Received,-9.50%
+Storehouse,Glory Level,15,883,6014,12001,Siege Damage,10.50%,Siege Damage Received,-10.50%
+Storehouse,Glory Level,16,1369,7383,18620,Siege Damage,11.80%,Siege Damage Received,-11.80%
+Storehouse,Glory Level,17,1405,8788,19104,Siege Damage,13.10%,Siege Damage Received,-13.10%
+Storehouse,Glory Level,18,1440,10228,19588,Siege Damage,14.40%,Siege Damage Received,-14.40%
+Storehouse,Glory Level,19,1477,11705,20081,Siege Damage,15.70%,Siege Damage Received,-15.70%
+Storehouse,Glory Level,20,1512,13217,20565,Siege Damage,17.00%,Siege Damage Received,-17.00%
+Storehouse,Glory Level,21,2168,15385,29482,Siege Damage,18.60%,Siege Damage Received,-18.60%
+Storehouse,Glory Level,22,2224,17609,30248,Siege Damage,20.20%,Siege Damage Received,-20.20%
+Storehouse,Glory Level,23,2280,19889,31013,Siege Damage,21.80%,Siege Damage Received,-21.80%
+Storehouse,Glory Level,24,2337,22226,31789,Siege Damage,23.40%,Siege Damage Received,-23.40%
+Storehouse,Glory Level,25,2393,24619,32555,Siege Damage,25.00%,Siege Damage Received,-25.00%
+Storehouse,Glory Level,26,2852,27471,38792,Siege Damage,26.90%,Siege Damage Received,-26.90%
+Storehouse,Glory Level,27,2926,30397,39800,Siege Damage,28.80%,Siege Damage Received,-28.80%
+Storehouse,Glory Level,28,3000,33397,40807,Siege Damage,30.70%,Siege Damage Received,-30.70%
+Storehouse,Glory Level,29,3075,36472,41825,Siege Damage,32.60%,Siege Damage Received,-32.60%
+Storehouse,Glory Level,30,3149,39621,42832,Siege Damage,34.50%,Siege Damage Received,-34.50%
+Storehouse,Glory Level,31,3194,42815,43447,Siege Damage,36.70%,Siege Damage Received,-36.70%
+Storehouse,Glory Level,32,3277,46092,44575,Siege Damage,38.90%,Siege Damage Received,-38.90%
+Storehouse,Glory Level,33,3360,49452,45704,Siege Damage,41.10%,Siege Damage Received,-41.10%
+Storehouse,Glory Level,34,3444,52896,46842,Siege Damage,43.30%,Siege Damage Received,-43.30%
+Storehouse,Glory Level,35,3527,56423,47971,Siege Damage,45.50%,Siege Damage Received,-45.50%
+Storehouse,Glory Level,36,3536,59959,48102,Siege Damage,48.00%,Siege Damage Received,-48.00%
+Storehouse,Glory Level,37,3628,63587,49351,Siege Damage,50.50%,Siege Damage Received,-50.50%
+Storehouse,Glory Level,38,3720,67307,50601,Siege Damage,53.00%,Siege Damage Received,-53.00%
+Storehouse,Glory Level,39,3813,71120,51860,Siege Damage,55.50%,Siege Damage Received,-55.50%
+Storehouse,Glory Level,40,3904,75024,53110,Siege Damage,58.00%,Siege Damage Received,-58.00%
+Storehouse,Glory Level,41,3992,79016,54309,Siege Damage,60.80%,Siege Damage Received,-60.80%
+Storehouse,Glory Level,42,4096,83112,55719,Siege Damage,63.60%,Siege Damage Received,-63.60%
+Storehouse,Glory Level,43,4200,87312,57130,Siege Damage,66.40%,Siege Damage Received,-66.40%
+Storehouse,Glory Level,44,4304,91616,58550,Siege Damage,69.20%,Siege Damage Received,-69.20%
+Storehouse,Glory Level,45,4408,96024,59961,Siege Damage,72.00%,Siege Damage Received,-72.00%
+Storehouse,Glory Level,46,4563,100587,62067,Siege Damage,75.10%,Siege Damage Received,-75.10%
+Storehouse,Glory Level,47,4681,105268,63679,Siege Damage,78.20%,Siege Damage Received,-78.20%
+Storehouse,Glory Level,48,4800,110068,65291,Siege Damage,81.30%,Siege Damage Received,-81.30%
+Storehouse,Glory Level,49,4919,114987,66913,Siege Damage,84.40%,Siege Damage Received,-84.40%
+Storehouse,Glory Level,50,5038,120025,68525,Siege Damage,87.50%,Siege Damage Received,-87.50%
+Storehouse,Glory Star,1,9930,9930,135069,Troop Protection Blessing,1.80%,,
+Storehouse,Glory Star,2,15158,25088,206189,Troop Protection Blessing,4.50%,,
+Storehouse,Glory Star,3,15572,40660,211812,Troop Protection Blessing,7.20%,,
+Storehouse,Glory Star,4,21751,62411,295865,Troop Protection Blessing,10.80%,,
+Storehouse,Glory Star,5,22838,85249,310658,Troop Protection Blessing,14.40%,,
+Storehouse,Glory Star,6,46609,131858,633996,Troop Protection Blessing,21.60%,,
+Storehouse,Glory Star,7,71370,203228,970806,Troop Protection Blessing,32.40%,,
+Storehouse,Glory Star,8,120909,324137,1644659,Troop Protection Blessing,48.60%,,
+Storehouse,Glory Star,9,167481,491618,2278157,Troop Protection Blessing,68.40%,,
+Storehouse,Glory Star,10,228383,720001,3106578,Troop Protection Blessing,90.00%,,
+Lion Throne,Glory Level,1,163,163,2218,Troop Attack,0.50%,,
+Lion Throne,Glory Level,2,168,331,2279,Troop Attack,0.90%,,
+Lion Throne,Glory Level,3,171,502,2319,Troop Attack,1.30%,,
+Lion Throne,Glory Level,4,175,677,2380,Troop Attack,1.70%,,
+Lion Throne,Glory Level,5,180,857,2441,Troop Attack,2.10%,,
+Lion Throne,Glory Level,6,531,1388,7221,Troop Attack,2.70%,,
+Lion Throne,Glory Level,7,545,1933,7404,Troop Attack,3.30%,,
+Lion Throne,Glory Level,8,558,2491,7587,Troop Attack,3.90%,,
+Lion Throne,Glory Level,9,573,3064,7791,Troop Attack,4.50%,,
+Lion Throne,Glory Level,10,587,3651,7974,Troop Attack,5.10%,,
+Lion Throne,Glory Level,11,1612,5263,21927,Troop Attack,5.90%,,
+Lion Throne,Glory Level,12,1654,6917,22497,Troop Attack,6.70%,,
+Lion Throne,Glory Level,13,1696,8613,23066,Troop Attack,7.50%,,
+Lion Throne,Glory Level,14,1739,10352,23656,Troop Attack,8.30%,,
+Lion Throne,Glory Level,15,1781,12133,24226,Troop Attack,9.10%,,
+Lion Throne,Glory Level,16,2764,14897,37589,Troop Attack,10.10%,,
+Lion Throne,Glory Level,17,2835,17732,38566,Troop Attack,11.10%,,
+Lion Throne,Glory Level,18,2907,20639,39542,Troop Attack,12.10%,,
+Lion Throne,Glory Level,19,2980,23619,40539,Troop Attack,13.10%,,
+Lion Throne,Glory Level,20,3052,26671,41515,Troop Attack,14.10%,,
+Lion Throne,Glory Level,21,4375,31046,59516,Troop Attack,15.30%,,
+Lion Throne,Glory Level,22,4489,35535,61062,Troop Attack,16.50%,,
+Lion Throne,Glory Level,23,4603,40138,62608,Troop Attack,17.70%,,
+Lion Throne,Glory Level,24,4718,44856,64174,Troop Attack,18.90%,,
+Lion Throne,Glory Level,25,4831,49687,65720,Troop Attack,20.10%,,
+Lion Throne,Glory Level,26,5757,55444,78311,Troop Attack,21.50%,,
+Lion Throne,Glory Level,27,5906,61350,80345,Troop Attack,22.90%,,
+Lion Throne,Glory Level,28,6056,67406,82379,Troop Attack,24.30%,,
+Lion Throne,Glory Level,29,6207,73613,84433,Troop Attack,25.70%,,
+Lion Throne,Glory Level,30,6356,79969,86467,Troop Attack,27.10%,,
+Lion Throne,Glory Level,31,6448,86417,87708,Troop Attack,28.70%,,
+Lion Throne,Glory Level,32,6615,93032,89986,Troop Attack,30.30%,,
+Lion Throne,Glory Level,33,6782,99814,92264,Troop Attack,31.90%,,
+Lion Throne,Glory Level,34,6951,106765,94563,Troop Attack,33.50%,,
+Lion Throne,Glory Level,35,7119,113884,96841,Troop Attack,35.10%,,
+Lion Throne,Glory Level,36,7138,121022,97105,Troop Attack,36.90%,,
+Lion Throne,Glory Level,37,7324,128346,99627,Troop Attack,38.70%,,
+Lion Throne,Glory Level,38,7509,135855,102150,Troop Attack,40.50%,,
+Lion Throne,Glory Level,39,7696,143551,104692,Troop Attack,42.30%,,
+Lion Throne,Glory Level,40,7881,151432,107214,Troop Attack,44.10%,,
+Lion Throne,Glory Level,41,8059,159491,109635,Troop Attack,46.10%,,
+Lion Throne,Glory Level,42,8269,167760,112482,Troop Attack,48.10%,,
+Lion Throne,Glory Level,43,8478,176238,115330,Troop Attack,50.10%,,
+Lion Throne,Glory Level,44,8689,184927,118198,Troop Attack,52.10%,,
+Lion Throne,Glory Level,45,8898,193825,121046,Troop Attack,54.10%,,
+Lion Throne,Glory Level,46,9211,203036,125297,Troop Attack,56.30%,,
+Lion Throne,Glory Level,47,9450,212486,128551,Troop Attack,58.50%,,
+Lion Throne,Glory Level,48,9689,222175,131806,Troop Attack,60.70%,,
+Lion Throne,Glory Level,49,9930,232105,135081,Troop Attack,62.90%,,
+Lion Throne,Glory Level,50,10169,242274,138335,Troop Attack,65.10%,,
+Lion Throne,Glory Star,1,8040,8040,109362,Troop Attack Blessing,0.70%,Troop Protection Blessing,0.70%
+Lion Throne,Glory Star,2,12084,20124,164375,Troop Attack Blessing,1.80%,Troop Protection Blessing,1.80%
+Lion Throne,Glory Star,3,12634,32758,171852,Troop Attack Blessing,2.90%,Troop Protection Blessing,2.90%
+Lion Throne,Glory Star,4,16844,49602,229127,Troop Attack Blessing,4.30%,Troop Protection Blessing,4.30%
+Lion Throne,Glory Star,5,18950,68552,257771,Troop Attack Blessing,5.80%,Troop Protection Blessing,5.80%
+Lion Throne,Glory Star,6,36096,104648,490998,Troop Attack Blessing,8.60%,Troop Protection Blessing,8.60%
+Lion Throne,Glory Star,7,57904,162552,787643,Troop Attack Blessing,13.00%,Troop Protection Blessing,13.00%
+Lion Throne,Glory Star,8,89180,251732,1213065,Troop Attack Blessing,19.00%,Troop Protection Blessing,19.00%
+Lion Throne,Glory Star,9,134760,386492,1833070,Troop Attack Blessing,27.00%,Troop Protection Blessing,27.00%
+Lion Throne,Glory Star,10,189506,575998,2577753,Troop Attack Blessing,36.00%,Troop Protection Blessing,36.00%
+Embassy,Glory Level,1,163,163,2218,Troop Health,0.50%,,
+Embassy,Glory Level,2,168,331,2279,Troop Health,0.90%,,
+Embassy,Glory Level,3,171,502,2319,Troop Health,1.30%,,
+Embassy,Glory Level,4,175,677,2380,Troop Health,1.70%,,
+Embassy,Glory Level,5,180,857,2441,Troop Health,2.10%,,
+Embassy,Glory Level,6,531,1388,7221,Troop Health,2.70%,,
+Embassy,Glory Level,7,545,1933,7404,Troop Health,3.30%,,
+Embassy,Glory Level,8,558,2491,7587,Troop Health,3.90%,,
+Embassy,Glory Level,9,573,3064,7791,Troop Health,4.50%,,
+Embassy,Glory Level,10,587,3651,7974,Troop Health,5.10%,,
+Embassy,Glory Level,11,1612,5263,21927,Troop Health,5.90%,,
+Embassy,Glory Level,12,1654,6917,22497,Troop Health,6.70%,,
+Embassy,Glory Level,13,1696,8613,23066,Troop Health,7.50%,,
+Embassy,Glory Level,14,1739,10352,23656,Troop Health,8.30%,,
+Embassy,Glory Level,15,1781,12133,24226,Troop Health,9.10%,,
+Embassy,Glory Level,16,2764,14897,37589,Troop Health,10.10%,,
+Embassy,Glory Level,17,2835,17732,38566,Troop Health,11.10%,,
+Embassy,Glory Level,18,2907,20639,39542,Troop Health,12.10%,,
+Embassy,Glory Level,19,2980,23619,40539,Troop Health,13.10%,,
+Embassy,Glory Level,20,3052,26671,41515,Troop Health,14.10%,,
+Embassy,Glory Level,21,4375,31046,59516,Troop Health,15.30%,,
+Embassy,Glory Level,22,4489,35535,61062,Troop Health,16.50%,,
+Embassy,Glory Level,23,4603,40138,62608,Troop Health,17.70%,,
+Embassy,Glory Level,24,4718,44856,64174,Troop Health,18.90%,,
+Embassy,Glory Level,25,4831,49687,65720,Troop Health,20.10%,,
+Embassy,Glory Level,26,5757,55444,78311,Troop Health,21.50%,,
+Embassy,Glory Level,27,5906,61350,80345,Troop Health,22.90%,,
+Embassy,Glory Level,28,6056,67406,82379,Troop Health,24.30%,,
+Embassy,Glory Level,29,6207,73613,84433,Troop Health,25.70%,,
+Embassy,Glory Level,30,6356,79969,86467,Troop Health,27.10%,,
+Embassy,Glory Level,31,11414,91383,155260,Troop Health,28.70%,Hospital Capacity,10.00%
+Embassy,Glory Level,32,11710,103093,159293,Troop Health,30.30%,Hospital Capacity,20.00%
+Embassy,Glory Level,33,12006,115099,163326,Troop Health,31.90%,Hospital Capacity,30.00%
+Embassy,Glory Level,34,12305,127404,167393,Troop Health,33.50%,Hospital Capacity,40.00%
+Embassy,Glory Level,35,12602,140006,171426,Troop Health,35.10%,Hospital Capacity,50.00%
+Embassy,Glory Level,36,12637,152643,171908,Troop Health,36.90%,Hospital Capacity,70.00%
+Embassy,Glory Level,37,12966,165609,176375,Troop Health,38.70%,Hospital Capacity,90.00%
+Embassy,Glory Level,38,13293,178902,180830,Troop Health,40.50%,Hospital Capacity,110.00%
+Embassy,Glory Level,39,13623,192525,185317,Troop Health,42.30%,Hospital Capacity,130.00%
+Embassy,Glory Level,40,13951,206476,189784,Troop Health,44.10%,Hospital Capacity,150.00%
+Embassy,Glory Level,41,14267,220743,194082,Troop Health,46.10%,Hospital Capacity,180.00%
+Embassy,Glory Level,42,14638,235381,199119,Troop Health,48.10%,Hospital Capacity,210.00%
+Embassy,Glory Level,43,15008,250389,204157,Troop Health,50.10%,Hospital Capacity,240.00%
+Embassy,Glory Level,44,15381,265770,209229,Troop Health,52.10%,Hospital Capacity,270.00%
+Embassy,Glory Level,45,15751,281521,214267,Troop Health,54.10%,Hospital Capacity,300.00%
+Embassy,Glory Level,46,16306,297827,221810,Troop Health,56.30%,Hospital Capacity,340.00%
+Embassy,Glory Level,47,16729,314556,227567,Troop Health,58.50%,Hospital Capacity,380.00%
+Embassy,Glory Level,48,17152,331708,233325,Troop Health,60.70%,Hospital Capacity,420.00%
+Embassy,Glory Level,49,17578,349286,239116,Troop Health,62.90%,Hospital Capacity,460.00%
+Embassy,Glory Level,50,18001,367287,244873,Troop Health,65.10%,Hospital Capacity,500.00%
+Embassy,Glory Star,1,12454,12454,169405,Troop Attack Blessing,1.08%,Troop Protection Blessing,1.08%
+Embassy,Glory Star,2,17868,30322,243055,Troop Attack Blessing,2.70%,Troop Protection Blessing,2.70%
+Embassy,Glory Star,3,18682,49004,254115,Troop Attack Blessing,4.32%,Troop Protection Blessing,4.32%
+Embassy,Glory Star,4,26094,75098,354944,Troop Attack Blessing,6.48%,Troop Protection Blessing,6.48%
+Embassy,Glory Star,5,27398,102496,372687,Troop Attack Blessing,8.64%,Troop Protection Blessing,8.64%
+Embassy,Glory Star,6,55916,158412,760596,Troop Attack Blessing,12.96%,Troop Protection Blessing,12.96%
+Embassy,Glory Star,7,85622,244034,1164668,Troop Attack Blessing,19.44%,Troop Protection Blessing,19.44%
+Embassy,Glory Star,8,145052,389086,1973072,Troop Attack Blessing,29.16%,Troop Protection Blessing,29.16%
+Embassy,Glory Star,9,200924,590010,2733071,Troop Attack Blessing,41.04%,Troop Protection Blessing,41.04%
+Embassy,Glory Star,10,273988,863998,3726920,Troop Attack Blessing,54.00%,Troop Protection Blessing,54.00%
+War Fortress,Glory Level,1,81,81,1099,Cavalry Damage,0.40%,Cavalry Damage Received,-0.40%
+War Fortress,Glory Level,2,83,164,1129,Cavalry Damage,0.80%,Cavalry Damage Received,-0.80%
+War Fortress,Glory Level,3,85,249,1149,Cavalry Damage,1.20%,Cavalry Damage Received,-1.20%
+War Fortress,Glory Level,4,87,336,1179,Cavalry Damage,1.60%,Cavalry Damage Received,-1.60%
+War Fortress,Glory Level,5,89,425,1210,Cavalry Damage,2.00%,Cavalry Damage Received,-2.00%
+War Fortress,Glory Level,6,263,688,3577,Cavalry Damage,2.70%,Cavalry Damage Received,-2.70%
+War Fortress,Glory Level,7,270,958,3668,Cavalry Damage,3.40%,Cavalry Damage Received,-3.40%
+War Fortress,Glory Level,8,277,1235,3759,Cavalry Damage,4.10%,Cavalry Damage Received,-4.10%
+War Fortress,Glory Level,9,284,1519,3859,Cavalry Damage,4.80%,Cavalry Damage Received,-4.80%
+War Fortress,Glory Level,10,291,1810,3950,Cavalry Damage,5.50%,Cavalry Damage Received,-5.50%
+War Fortress,Glory Level,11,799,2609,10862,Cavalry Damage,6.50%,Cavalry Damage Received,-6.50%
+War Fortress,Glory Level,12,820,3429,11144,Cavalry Damage,7.50%,Cavalry Damage Received,-7.50%
+War Fortress,Glory Level,13,840,4269,11426,Cavalry Damage,8.50%,Cavalry Damage Received,-8.50%
+War Fortress,Glory Level,14,862,5131,11719,Cavalry Damage,9.50%,Cavalry Damage Received,-9.50%
+War Fortress,Glory Level,15,883,6014,12001,Cavalry Damage,10.50%,Cavalry Damage Received,-10.50%
+War Fortress,Glory Level,16,1369,7383,18620,Cavalry Damage,11.80%,Cavalry Damage Received,-11.80%
+War Fortress,Glory Level,17,1405,8788,19104,Cavalry Damage,13.10%,Cavalry Damage Received,-13.10%
+War Fortress,Glory Level,18,1440,10228,19588,Cavalry Damage,14.40%,Cavalry Damage Received,-14.40%
+War Fortress,Glory Level,19,1477,11705,20081,Cavalry Damage,15.70%,Cavalry Damage Received,-15.70%
+War Fortress,Glory Level,20,1512,13217,20565,Cavalry Damage,17.00%,Cavalry Damage Received,-17.00%
+War Fortress,Glory Level,21,2168,15385,29482,Cavalry Damage,18.60%,Cavalry Damage Received,-18.60%
+War Fortress,Glory Level,22,2224,17609,30248,Cavalry Damage,20.20%,Cavalry Damage Received,-20.20%
+War Fortress,Glory Level,23,2280,19889,31013,Cavalry Damage,21.80%,Cavalry Damage Received,-21.80%
+War Fortress,Glory Level,24,2337,22226,31789,Cavalry Damage,23.40%,Cavalry Damage Received,-23.40%
+War Fortress,Glory Level,25,2393,24619,32555,Cavalry Damage,25.00%,Cavalry Damage Received,-25.00%
+War Fortress,Glory Level,26,2852,27471,38792,Cavalry Damage,26.90%,Cavalry Damage Received,-26.90%
+War Fortress,Glory Level,27,2926,30397,39800,Cavalry Damage,28.80%,Cavalry Damage Received,-28.80%
+War Fortress,Glory Level,28,3000,33397,40807,Cavalry Damage,30.70%,Cavalry Damage Received,-30.70%
+War Fortress,Glory Level,29,3075,36472,41825,Cavalry Damage,32.60%,Cavalry Damage Received,-32.60%
+War Fortress,Glory Level,30,3149,39621,42832,Cavalry Damage,34.50%,Cavalry Damage Received,-34.50%
+War Fortress,Glory Level,31,3194,42815,43447,Cavalry Damage,36.70%,Cavalry Damage Received,-36.70%
+War Fortress,Glory Level,32,3277,46092,44575,Cavalry Damage,38.90%,Cavalry Damage Received,-38.90%
+War Fortress,Glory Level,33,3360,49452,45704,Cavalry Damage,41.10%,Cavalry Damage Received,-41.10%
+War Fortress,Glory Level,34,3444,52896,46842,Cavalry Damage,43.30%,Cavalry Damage Received,-43.30%
+War Fortress,Glory Level,35,3527,56423,47971,Cavalry Damage,45.50%,Cavalry Damage Received,-45.50%
+War Fortress,Glory Level,36,3536,59959,48102,Cavalry Damage,48.00%,Cavalry Damage Received,-48.00%
+War Fortress,Glory Level,37,3628,63587,49351,Cavalry Damage,50.50%,Cavalry Damage Received,-50.50%
+War Fortress,Glory Level,38,3720,67307,50601,Cavalry Damage,53.00%,Cavalry Damage Received,-53.00%
+War Fortress,Glory Level,39,3813,71120,51860,Cavalry Damage,55.50%,Cavalry Damage Received,-55.50%
+War Fortress,Glory Level,40,3904,75024,53110,Cavalry Damage,58.00%,Cavalry Damage Received,-58.00%
+War Fortress,Glory Level,41,3992,79016,54309,Cavalry Damage,60.80%,Cavalry Damage Received,-60.80%
+War Fortress,Glory Level,42,4096,83112,55719,Cavalry Damage,63.60%,Cavalry Damage Received,-63.60%
+War Fortress,Glory Level,43,4200,87312,57130,Cavalry Damage,66.40%,Cavalry Damage Received,-66.40%
+War Fortress,Glory Level,44,4304,91616,58550,Cavalry Damage,69.20%,Cavalry Damage Received,-69.20%
+War Fortress,Glory Level,45,4408,96024,59961,Cavalry Damage,72.00%,Cavalry Damage Received,-72.00%
+War Fortress,Glory Level,46,4563,100587,62067,Cavalry Damage,75.10%,Cavalry Damage Received,-75.10%
+War Fortress,Glory Level,47,4681,105268,63679,Cavalry Damage,78.20%,Cavalry Damage Received,-78.20%
+War Fortress,Glory Level,48,4800,110068,65291,Cavalry Damage,81.30%,Cavalry Damage Received,-81.30%
+War Fortress,Glory Level,49,4919,114987,66913,Cavalry Damage,84.40%,Cavalry Damage Received,-84.40%
+War Fortress,Glory Level,50,5038,120025,68525,Cavalry Damage,87.50%,Cavalry Damage Received,-87.50%
+War Fortress,Glory Star,1,9930,9930,135073,Troop Attack Blessing,1.80%,,
+War Fortress,Glory Star,2,15158,25088,206186,Troop Attack Blessing,4.50%,,
+War Fortress,Glory Star,3,15572,40660,211818,Troop Attack Blessing,7.20%,,
+War Fortress,Glory Star,4,21751,62411,295868,Troop Attack Blessing,10.80%,,
+War Fortress,Glory Star,5,22838,85249,310654,Troop Attack Blessing,14.40%,,
+War Fortress,Glory Star,6,46609,131858,633998,Troop Attack Blessing,21.60%,,
+War Fortress,Glory Star,7,71370,203228,970809,Troop Attack Blessing,32.40%,,
+War Fortress,Glory Star,8,120909,324137,1644663,Troop Attack Blessing,48.60%,,
+War Fortress,Glory Star,9,167481,491618,2278158,Troop Attack Blessing,68.40%,,
+War Fortress,Glory Star,10,228383,720001,3106576,Troop Attack Blessing,90.00%,,
+Barracks,Glory Level,1,109,109,1483,Infantry Attack,0.50%,,
+Barracks,Glory Level,2,112,221,1524,Infantry Attack,1.50%,,
+Barracks,Glory Level,3,114,335,1551,Infantry Attack,2.50%,,
+Barracks,Glory Level,4,117,452,1592,Infantry Attack,3.50%,,
+Barracks,Glory Level,5,120,572,1633,Infantry Attack,4.50%,,
+Barracks,Glory Level,6,355,927,4829,Infantry Attack,6.00%,,
+Barracks,Glory Level,7,364,1291,4952,Infantry Attack,7.50%,,
+Barracks,Glory Level,8,373,1664,5074,Infantry Attack,9.00%,,
+Barracks,Glory Level,9,383,2047,5210,Infantry Attack,10.50%,,
+Barracks,Glory Level,10,392,2439,5333,Infantry Attack,12.00%,,
+Barracks,Glory Level,11,1078,3517,14664,Infantry Attack,14.00%,,
+Barracks,Glory Level,12,1106,4623,15045,Infantry Attack,16.00%,,
+Barracks,Glory Level,13,1134,5757,15425,Infantry Attack,18.00%,,
+Barracks,Glory Level,14,1163,6920,15820,Infantry Attack,20.00%,,
+Barracks,Glory Level,15,1191,8111,16201,Infantry Attack,22.00%,,
+Barracks,Glory Level,16,1848,9959,25137,Infantry Attack,24.50%,,
+Barracks,Glory Level,17,1896,11855,25790,Infantry Attack,27.00%,,
+Barracks,Glory Level,18,1944,13799,26443,Infantry Attack,29.50%,,
+Barracks,Glory Level,19,1993,15792,27110,Infantry Attack,32.00%,,
+Barracks,Glory Level,20,2041,17833,27763,Infantry Attack,34.50%,,
+Barracks,Glory Level,21,2926,20759,39801,Infantry Attack,37.50%,,
+Barracks,Glory Level,22,3002,23761,40834,Infantry Attack,40.50%,,
+Barracks,Glory Level,23,3078,26839,41868,Infantry Attack,43.50%,,
+Barracks,Glory Level,24,3155,29994,42915,Infantry Attack,46.50%,,
+Barracks,Glory Level,25,3231,33225,43949,Infantry Attack,49.50%,,
+Barracks,Glory Level,26,3850,37075,52369,Infantry Attack,53.00%,,
+Barracks,Glory Level,27,3950,41025,53729,Infantry Attack,56.50%,,
+Barracks,Glory Level,28,4050,45075,55089,Infantry Attack,60.00%,,
+Barracks,Glory Level,29,4151,49226,56463,Infantry Attack,63.50%,,
+Barracks,Glory Level,30,4251,53477,57823,Infantry Attack,67.00%,,
+Barracks,Glory Level,31,4312,57789,58653,Infantry Attack,71.00%,,
+Barracks,Glory Level,32,4424,62213,60177,Infantry Attack,75.00%,,
+Barracks,Glory Level,33,4536,66749,61700,Infantry Attack,79.00%,,
+Barracks,Glory Level,34,4649,71398,63237,Infantry Attack,83.00%,,
+Barracks,Glory Level,35,4761,76159,64761,Infantry Attack,87.00%,,
+Barracks,Glory Level,36,4774,80933,64937,Infantry Attack,91.50%,,
+Barracks,Glory Level,37,4898,85831,66624,Infantry Attack,96.00%,,
+Barracks,Glory Level,38,5022,90853,68311,Infantry Attack,100.50%,,
+Barracks,Glory Level,39,5147,96000,70011,Infantry Attack,105.00%,,
+Barracks,Glory Level,40,5271,101271,71698,Infantry Attack,109.50%,,
+Barracks,Glory Level,41,5390,106661,73316,Infantry Attack,114.50%,,
+Barracks,Glory Level,42,5530,112191,75221,Infantry Attack,119.50%,,
+Barracks,Glory Level,43,5670,117861,77125,Infantry Attack,124.50%,,
+Barracks,Glory Level,44,5811,123672,79043,Infantry Attack,129.50%,,
+Barracks,Glory Level,45,5951,129623,80947,Infantry Attack,134.50%,,
+Barracks,Glory Level,46,6160,135783,83790,Infantry Attack,140.00%,,
+Barracks,Glory Level,47,6320,142103,85966,Infantry Attack,145.50%,,
+Barracks,Glory Level,48,6480,148583,88143,Infantry Attack,151.00%,,
+Barracks,Glory Level,49,6640,155223,90333,Infantry Attack,156.50%,,
+Barracks,Glory Level,50,6800,162023,92509,Infantry Attack,162.00%,,
+Barracks,Glory Star,1,5296,5296,72039,Troop Attack Blessing,0.96%,,
+Barracks,Glory Star,2,8084,13380,109962,Troop Attack Blessing,2.40%,,
+Barracks,Glory Star,3,8305,21685,112969,Troop Attack Blessing,3.84%,,
+Barracks,Glory Star,4,11600,33285,157789,Troop Attack Blessing,5.76%,,
+Barracks,Glory Star,5,12180,45465,165678,Troop Attack Blessing,7.68%,,
+Barracks,Glory Star,6,24858,70323,338131,Troop Attack Blessing,11.52%,,
+Barracks,Glory Star,7,38064,108387,517765,Troop Attack Blessing,17.28%,,
+Barracks,Glory Star,8,64485,172872,877156,Troop Attack Blessing,25.92%,,
+Barracks,Glory Star,9,89323,262195,1215015,Troop Attack Blessing,36.48%,,
+Barracks,Glory Star,10,121804,383999,1656837,Troop Attack Blessing,48.00%,,
+Stables,Glory Level,1,109,109,1483,Cavalry Attack,0.50%,,
+Stables,Glory Level,2,112,221,1524,Cavalry Attack,1.50%,,
+Stables,Glory Level,3,114,335,1551,Cavalry Attack,2.50%,,
+Stables,Glory Level,4,117,452,1592,Cavalry Attack,3.50%,,
+Stables,Glory Level,5,120,572,1633,Cavalry Attack,4.50%,,
+Stables,Glory Level,6,355,927,4829,Cavalry Attack,6.00%,,
+Stables,Glory Level,7,364,1291,4952,Cavalry Attack,7.50%,,
+Stables,Glory Level,8,373,1664,5074,Cavalry Attack,9.00%,,
+Stables,Glory Level,9,383,2047,5210,Cavalry Attack,10.50%,,
+Stables,Glory Level,10,392,2439,5333,Cavalry Attack,12.00%,,
+Stables,Glory Level,11,1078,3517,14664,Cavalry Attack,14.00%,,
+Stables,Glory Level,12,1106,4623,15045,Cavalry Attack,16.00%,,
+Stables,Glory Level,13,1134,5757,15425,Cavalry Attack,18.00%,,
+Stables,Glory Level,14,1163,6920,15820,Cavalry Attack,20.00%,,
+Stables,Glory Level,15,1191,8111,16201,Cavalry Attack,22.00%,,
+Stables,Glory Level,16,1848,9959,25137,Cavalry Attack,24.50%,,
+Stables,Glory Level,17,1896,11855,25790,Cavalry Attack,27.00%,,
+Stables,Glory Level,18,1944,13799,26443,Cavalry Attack,29.50%,,
+Stables,Glory Level,19,1993,15792,27110,Cavalry Attack,32.00%,,
+Stables,Glory Level,20,2041,17833,27763,Cavalry Attack,34.50%,,
+Stables,Glory Level,21,2926,20759,39801,Cavalry Attack,37.50%,,
+Stables,Glory Level,22,3002,23761,40834,Cavalry Attack,40.50%,,
+Stables,Glory Level,23,3078,26839,41868,Cavalry Attack,43.50%,,
+Stables,Glory Level,24,3155,29994,42915,Cavalry Attack,46.50%,,
+Stables,Glory Level,25,3231,33225,43949,Cavalry Attack,49.50%,,
+Stables,Glory Level,26,3850,37075,52369,Cavalry Attack,53.00%,,
+Stables,Glory Level,27,3950,41025,53729,Cavalry Attack,56.50%,,
+Stables,Glory Level,28,4050,45075,55089,Cavalry Attack,60.00%,,
+Stables,Glory Level,29,4151,49226,56463,Cavalry Attack,63.50%,,
+Stables,Glory Level,30,4251,53477,57823,Cavalry Attack,67.00%,,
+Stables,Glory Level,31,4312,57789,58653,Cavalry Attack,71.00%,,
+Stables,Glory Level,32,4424,62213,60177,Cavalry Attack,75.00%,,
+Stables,Glory Level,33,4536,66749,61700,Cavalry Attack,79.00%,,
+Stables,Glory Level,34,4649,71398,63237,Cavalry Attack,83.00%,,
+Stables,Glory Level,35,4761,76159,64761,Cavalry Attack,87.00%,,
+Stables,Glory Level,36,4774,80933,64937,Cavalry Attack,91.50%,,
+Stables,Glory Level,37,4898,85831,66624,Cavalry Attack,96.00%,,
+Stables,Glory Level,38,5022,90853,68311,Cavalry Attack,100.50%,,
+Stables,Glory Level,39,5147,96000,70011,Cavalry Attack,105.00%,,
+Stables,Glory Level,40,5271,101271,71698,Cavalry Attack,109.50%,,
+Stables,Glory Level,41,5390,106661,73316,Cavalry Attack,114.50%,,
+Stables,Glory Level,42,5530,112191,75221,Cavalry Attack,119.50%,,
+Stables,Glory Level,43,5670,117861,77125,Cavalry Attack,124.50%,,
+Stables,Glory Level,44,5811,123672,79043,Cavalry Attack,129.50%,,
+Stables,Glory Level,45,5951,129623,80947,Cavalry Attack,134.50%,,
+Stables,Glory Level,46,6160,135783,83790,Cavalry Attack,140.00%,,
+Stables,Glory Level,47,6320,142103,85966,Cavalry Attack,145.50%,,
+Stables,Glory Level,48,6480,148583,88143,Cavalry Attack,151.00%,,
+Stables,Glory Level,49,6640,155223,90333,Cavalry Attack,156.50%,,
+Stables,Glory Level,50,6800,162023,92509,Cavalry Attack,162.00%,,
+Stables,Glory Star,1,8257,8257,112316,Troop Attack Blessing,1.50%,,
+Stables,Glory Star,2,11204,19461,152402,Troop Attack Blessing,3.50%,,
+Stables,Glory Star,3,11509,30970,156551,Troop Attack Blessing,5.50%,,
+Stables,Glory Star,4,15072,46042,205017,Troop Attack Blessing,8.00%,,
+Stables,Glory Star,5,18991,65033,258325,Troop Attack Blessing,11.00%,,
+Stables,Glory Star,6,32297,97330,439319,Troop Attack Blessing,16.00%,,
+Stables,Glory Star,7,59345,156675,807239,Troop Attack Blessing,25.00%,,
+Stables,Glory Star,8,89367,246042,1215613,Troop Attack Blessing,37.00%,,
+Stables,Glory Star,9,126603,372645,1722115,Troop Attack Blessing,52.00%,,
+Stables,Glory Star,10,179355,552000,2439673,Troop Attack Blessing,69.00%,,
+Range,Glory Level,1,109,109,1483,Archer Attack,0.50%,,
+Range,Glory Level,2,112,221,1524,Archer Attack,1.50%,,
+Range,Glory Level,3,114,335,1551,Archer Attack,2.50%,,
+Range,Glory Level,4,117,452,1592,Archer Attack,3.50%,,
+Range,Glory Level,5,120,572,1633,Archer Attack,4.50%,,
+Range,Glory Level,6,355,927,4829,Archer Attack,6.00%,,
+Range,Glory Level,7,364,1291,4952,Archer Attack,7.50%,,
+Range,Glory Level,8,373,1664,5074,Archer Attack,9.00%,,
+Range,Glory Level,9,383,2047,5210,Archer Attack,10.50%,,
+Range,Glory Level,10,392,2439,5333,Archer Attack,12.00%,,
+Range,Glory Level,11,1078,3517,14664,Archer Attack,14.00%,,
+Range,Glory Level,12,1106,4623,15045,Archer Attack,16.00%,,
+Range,Glory Level,13,1134,5757,15425,Archer Attack,18.00%,,
+Range,Glory Level,14,1163,6920,15820,Archer Attack,20.00%,,
+Range,Glory Level,15,1191,8111,16201,Archer Attack,22.00%,,
+Range,Glory Level,16,1848,9959,25137,Archer Attack,24.50%,,
+Range,Glory Level,17,1896,11855,25790,Archer Attack,27.00%,,
+Range,Glory Level,18,1944,13799,26443,Archer Attack,29.50%,,
+Range,Glory Level,19,1993,15792,27110,Archer Attack,32.00%,,
+Range,Glory Level,20,2041,17833,27763,Archer Attack,34.50%,,
+Range,Glory Level,21,2926,20759,39801,Archer Attack,37.50%,,
+Range,Glory Level,22,3002,23761,40834,Archer Attack,40.50%,,
+Range,Glory Level,23,3078,26839,41868,Archer Attack,43.50%,,
+Range,Glory Level,24,3155,29994,42915,Archer Attack,46.50%,,
+Range,Glory Level,25,3231,33225,43949,Archer Attack,49.50%,,
+Range,Glory Level,26,3850,37075,52369,Archer Attack,53.00%,,
+Range,Glory Level,27,3950,41025,53729,Archer Attack,56.50%,,
+Range,Glory Level,28,4050,45075,55089,Archer Attack,60.00%,,
+Range,Glory Level,29,4151,49226,56463,Archer Attack,63.50%,,
+Range,Glory Level,30,4251,53477,57823,Archer Attack,67.00%,,
+Range,Glory Level,31,4312,57789,58653,Archer Attack,71.00%,,
+Range,Glory Level,32,4424,62213,60177,Archer Attack,75.00%,,
+Range,Glory Level,33,4536,66749,61700,Archer Attack,79.00%,,
+Range,Glory Level,34,4649,71398,63237,Archer Attack,83.00%,,
+Range,Glory Level,35,4761,76159,64761,Archer Attack,87.00%,,
+Range,Glory Level,36,4774,80933,64937,Archer Attack,91.50%,,
+Range,Glory Level,37,4898,85831,66624,Archer Attack,96.00%,,
+Range,Glory Level,38,5022,90853,68311,Archer Attack,100.50%,,
+Range,Glory Level,39,5147,96000,70011,Archer Attack,105.00%,,
+Range,Glory Level,40,5271,101271,71698,Archer Attack,109.50%,,
+Range,Glory Level,41,5390,106661,73316,Archer Attack,114.50%,,
+Range,Glory Level,42,5530,112191,75221,Archer Attack,119.50%,,
+Range,Glory Level,43,5670,117861,77125,Archer Attack,124.50%,,
+Range,Glory Level,44,5811,123672,79043,Archer Attack,129.50%,,
+Range,Glory Level,45,5951,129623,80947,Archer Attack,134.50%,,
+Range,Glory Level,46,6160,135783,83790,Archer Attack,140.00%,,
+Range,Glory Level,47,6320,142103,85966,Archer Attack,145.50%,,
+Range,Glory Level,48,6480,148583,88143,Archer Attack,151.00%,,
+Range,Glory Level,49,6640,155223,90333,Archer Attack,156.50%,,
+Range,Glory Level,50,6800,162023,92509,Archer Attack,162.00%,,
+Range,Glory Star,1,8257,8257,112316,Troop Attack Blessing,1.50%,,
+Range,Glory Star,2,11204,19461,152402,Troop Attack Blessing,3.50%,,
+Range,Glory Star,3,11509,30970,156551,Troop Attack Blessing,5.50%,,
+Range,Glory Star,4,15072,46042,205017,Troop Attack Blessing,8.00%,,
+Range,Glory Star,5,18991,65033,258325,Troop Attack Blessing,11.00%,,
+Range,Glory Star,6,32297,97330,439319,Troop Attack Blessing,16.00%,,
+Range,Glory Star,7,59345,156675,807239,Troop Attack Blessing,25.00%,,
+Range,Glory Star,8,89367,246042,1215613,Troop Attack Blessing,37.00%,,
+Range,Glory Star,9,126603,372645,1722115,Troop Attack Blessing,52.00%,,
+Range,Glory Star,10,179355,552000,2439673,Troop Attack Blessing,69.00%,,
+Siege Workshop,Glory Level,1,109,109,1483,Siege Attack,0.50%,,
+Siege Workshop,Glory Level,2,112,221,1524,Siege Attack,1.50%,,
+Siege Workshop,Glory Level,3,114,335,1551,Siege Attack,2.50%,,
+Siege Workshop,Glory Level,4,117,452,1592,Siege Attack,3.50%,,
+Siege Workshop,Glory Level,5,120,572,1633,Siege Attack,4.50%,,
+Siege Workshop,Glory Level,6,355,927,4829,Siege Attack,6.00%,,
+Siege Workshop,Glory Level,7,364,1291,4952,Siege Attack,7.50%,,
+Siege Workshop,Glory Level,8,373,1664,5074,Siege Attack,9.00%,,
+Siege Workshop,Glory Level,9,383,2047,5210,Siege Attack,10.50%,,
+Siege Workshop,Glory Level,10,392,2439,5333,Siege Attack,12.00%,,
+Siege Workshop,Glory Level,11,1078,3517,14664,Siege Attack,14.00%,,
+Siege Workshop,Glory Level,12,1106,4623,15045,Siege Attack,16.00%,,
+Siege Workshop,Glory Level,13,1134,5757,15425,Siege Attack,18.00%,,
+Siege Workshop,Glory Level,14,1163,6920,15820,Siege Attack,20.00%,,
+Siege Workshop,Glory Level,15,1191,8111,16201,Siege Attack,22.00%,,
+Siege Workshop,Glory Level,16,1848,9959,25137,Siege Attack,24.50%,,
+Siege Workshop,Glory Level,17,1896,11855,25790,Siege Attack,27.00%,,
+Siege Workshop,Glory Level,18,1944,13799,26443,Siege Attack,29.50%,,
+Siege Workshop,Glory Level,19,1993,15792,27110,Siege Attack,32.00%,,
+Siege Workshop,Glory Level,20,2041,17833,27763,Siege Attack,34.50%,,
+Siege Workshop,Glory Level,21,2926,20759,39801,Siege Attack,37.50%,,
+Siege Workshop,Glory Level,22,3002,23761,40834,Siege Attack,40.50%,,
+Siege Workshop,Glory Level,23,3078,26839,41868,Siege Attack,43.50%,,
+Siege Workshop,Glory Level,24,3155,29994,42915,Siege Attack,46.50%,,
+Siege Workshop,Glory Level,25,3231,33225,43949,Siege Attack,49.50%,,
+Siege Workshop,Glory Level,26,3850,37075,52369,Siege Attack,53.00%,,
+Siege Workshop,Glory Level,27,3950,41025,53729,Siege Attack,56.50%,,
+Siege Workshop,Glory Level,28,4050,45075,55089,Siege Attack,60.00%,,
+Siege Workshop,Glory Level,29,4151,49226,56463,Siege Attack,63.50%,,
+Siege Workshop,Glory Level,30,4251,53477,57823,Siege Attack,67.00%,,
+Siege Workshop,Glory Level,31,4312,57789,58653,Siege Attack,71.00%,,
+Siege Workshop,Glory Level,32,4424,62213,60177,Siege Attack,75.00%,,
+Siege Workshop,Glory Level,33,4536,66749,61700,Siege Attack,79.00%,,
+Siege Workshop,Glory Level,34,4649,71398,63237,Siege Attack,83.00%,,
+Siege Workshop,Glory Level,35,4761,76159,64761,Siege Attack,87.00%,,
+Siege Workshop,Glory Level,36,4774,80933,64937,Siege Attack,91.50%,,
+Siege Workshop,Glory Level,37,4898,85831,66624,Siege Attack,96.00%,,
+Siege Workshop,Glory Level,38,5022,90853,68311,Siege Attack,100.50%,,
+Siege Workshop,Glory Level,39,5147,96000,70011,Siege Attack,105.00%,,
+Siege Workshop,Glory Level,40,5271,101271,71698,Siege Attack,109.50%,,
+Siege Workshop,Glory Level,41,5390,106661,73316,Siege Attack,114.50%,,
+Siege Workshop,Glory Level,42,5530,112191,75221,Siege Attack,119.50%,,
+Siege Workshop,Glory Level,43,5670,117861,77125,Siege Attack,124.50%,,
+Siege Workshop,Glory Level,44,5811,123672,79043,Siege Attack,129.50%,,
+Siege Workshop,Glory Level,45,5951,129623,80947,Siege Attack,134.50%,,
+Siege Workshop,Glory Level,46,6160,135783,83790,Siege Attack,140.00%,,
+Siege Workshop,Glory Level,47,6320,142103,85966,Siege Attack,145.50%,,
+Siege Workshop,Glory Level,48,6480,148583,88143,Siege Attack,151.00%,,
+Siege Workshop,Glory Level,49,6640,155223,90333,Siege Attack,156.50%,,
+Siege Workshop,Glory Level,50,6800,162023,92509,Siege Attack,162.00%,,
+Siege Workshop,Glory Star,1,11762,11762,159992,Troop Attack Blessing,2.04%,,
+Siege Workshop,Glory Star,2,16876,28638,229556,Troop Attack Blessing,5.10%,,
+Siege Workshop,Glory Star,3,17643,46281,239989,Troop Attack Blessing,8.16%,,
+Siege Workshop,Glory Star,4,24644,70925,335220,Troop Attack Blessing,12.24%,,
+Siege Workshop,Glory Star,5,25877,96802,351991,Troop Attack Blessing,16.32%,,
+Siege Workshop,Glory Star,6,52810,149612,718347,Troop Attack Blessing,24.48%,,
+Siege Workshop,Glory Star,7,80865,230477,1099965,Troop Attack Blessing,36.72%,,
+Siege Workshop,Glory Star,8,136994,367471,1863459,Troop Attack Blessing,55.08%,,
+Siege Workshop,Glory Star,9,189762,557233,2581234,Troop Attack Blessing,77.52%,,
+Siege Workshop,Glory Star,10,258767,816000,3519874,Troop Attack Blessing,102.00%,,
+Hall of War,Glory Level,1,163,163,2218,Troop Defense,0.50%,,
+Hall of War,Glory Level,2,168,331,2279,Troop Defense,0.90%,,
+Hall of War,Glory Level,3,171,502,2319,Troop Defense,1.30%,,
+Hall of War,Glory Level,4,175,677,2380,Troop Defense,1.70%,,
+Hall of War,Glory Level,5,180,857,2441,Troop Defense,2.10%,,
+Hall of War,Glory Level,6,531,1388,7221,Troop Defense,2.70%,,
+Hall of War,Glory Level,7,545,1933,7404,Troop Defense,3.30%,,
+Hall of War,Glory Level,8,558,2491,7587,Troop Defense,3.90%,,
+Hall of War,Glory Level,9,573,3064,7791,Troop Defense,4.50%,,
+Hall of War,Glory Level,10,587,3651,7974,Troop Defense,5.10%,,
+Hall of War,Glory Level,11,1612,5263,21927,Troop Defense,5.90%,,
+Hall of War,Glory Level,12,1654,6917,22497,Troop Defense,6.70%,,
+Hall of War,Glory Level,13,1696,8613,23066,Troop Defense,7.50%,,
+Hall of War,Glory Level,14,1739,10352,23656,Troop Defense,8.30%,,
+Hall of War,Glory Level,15,1781,12133,24226,Troop Defense,9.10%,,
+Hall of War,Glory Level,16,2764,14897,37589,Troop Defense,10.10%,,
+Hall of War,Glory Level,17,2835,17732,38566,Troop Defense,11.10%,,
+Hall of War,Glory Level,18,2907,20639,39542,Troop Defense,12.10%,,
+Hall of War,Glory Level,19,2980,23619,40539,Troop Defense,13.10%,,
+Hall of War,Glory Level,20,3052,26671,41515,Troop Defense,14.10%,,
+Hall of War,Glory Level,21,4375,31046,59516,Troop Defense,15.30%,,
+Hall of War,Glory Level,22,4489,35535,61062,Troop Defense,16.50%,,
+Hall of War,Glory Level,23,4603,40138,62608,Troop Defense,17.70%,,
+Hall of War,Glory Level,24,4718,44856,64174,Troop Defense,18.90%,,
+Hall of War,Glory Level,25,4831,49687,65720,Troop Defense,20.10%,,
+Hall of War,Glory Level,26,5757,55444,78311,Troop Defense,21.50%,,
+Hall of War,Glory Level,27,5906,61350,80345,Troop Defense,22.90%,,
+Hall of War,Glory Level,28,6056,67406,82379,Troop Defense,24.30%,,
+Hall of War,Glory Level,29,6207,73613,84433,Troop Defense,25.70%,,
+Hall of War,Glory Level,30,6356,79969,86467,Troop Defense,27.10%,,
+Hall of War,Glory Level,31,9924,89893,134995,Troop Defense,28.70%,March Capacity,10.00%
+Hall of War,Glory Level,32,10182,100075,138501,Troop Defense,30.30%,March Capacity,20.00%
+Hall of War,Glory Level,33,10439,110514,142007,Troop Defense,31.90%,March Capacity,30.00%
+Hall of War,Glory Level,34,10699,121213,145544,Troop Defense,33.50%,March Capacity,40.00%
+Hall of War,Glory Level,35,10957,132170,149051,Troop Defense,35.10%,March Capacity,50.00%
+Hall of War,Glory Level,36,10987,143157,149467,Troop Defense,36.90%,March Capacity,65.00%
+Hall of War,Glory Level,37,11273,154430,153351,Troop Defense,38.70%,March Capacity,80.00%
+Hall of War,Glory Level,38,11558,165988,157226,Troop Defense,40.50%,March Capacity,95.00%
+Hall of War,Glory Level,39,11845,177833,161129,Troop Defense,42.30%,March Capacity,110.00%
+Hall of War,Glory Level,40,12130,189963,165013,Troop Defense,44.10%,March Capacity,125.00%
+Hall of War,Glory Level,41,12405,202368,168748,Troop Defense,46.10%,March Capacity,145.00%
+Hall of War,Glory Level,42,12727,215095,173128,Troop Defense,48.10%,March Capacity,165.00%
+Hall of War,Glory Level,43,13049,228144,177509,Troop Defense,50.10%,March Capacity,185.00%
+Hall of War,Glory Level,44,13373,241517,181920,Troop Defense,52.10%,March Capacity,205.00%
+Hall of War,Glory Level,45,13695,255212,186301,Troop Defense,54.10%,March Capacity,225.00%
+Hall of War,Glory Level,46,14177,269389,192856,Troop Defense,56.30%,March Capacity,250.00%
+Hall of War,Glory Level,47,14545,283934,197862,Troop Defense,58.50%,March Capacity,275.00%
+Hall of War,Glory Level,48,14913,298847,202869,Troop Defense,60.70%,March Capacity,300.00%
+Hall of War,Glory Level,49,15284,314131,207906,Troop Defense,62.90%,March Capacity,325.00%
+Hall of War,Glory Level,50,15651,329782,212912,Troop Defense,65.10%,March Capacity,350.00%
+Hall of War,Glory Star,1,8040,8040,109362,Troop Attack Blessing,0.70%,Troop Protection Blessing,0.70%
+Hall of War,Glory Star,2,12084,20124,164375,Troop Attack Blessing,1.80%,Troop Protection Blessing,1.80%
+Hall of War,Glory Star,3,12634,32758,171852,Troop Attack Blessing,2.90%,Troop Protection Blessing,2.90%
+Hall of War,Glory Star,4,16844,49602,229127,Troop Attack Blessing,4.30%,Troop Protection Blessing,4.30%
+Hall of War,Glory Star,5,18950,68552,257771,Troop Attack Blessing,5.80%,Troop Protection Blessing,5.80%
+Hall of War,Glory Star,6,36096,104648,490998,Troop Attack Blessing,8.60%,Troop Protection Blessing,8.60%
+Hall of War,Glory Star,7,57904,162552,787643,Troop Attack Blessing,13.00%,Troop Protection Blessing,13.00%
+Hall of War,Glory Star,8,89180,251732,1213065,Troop Attack Blessing,19.00%,Troop Protection Blessing,19.00%
+Hall of War,Glory Star,9,134760,386492,1833070,Troop Attack Blessing,27.00%,Troop Protection Blessing,27.00%
+Hall of War,Glory Star,10,189506,575998,2577753,Troop Attack Blessing,36.00%,Troop Protection Blessing,36.00%
+University,Glory Level,1,109,109,1483,Archer Health,0.50%,Archer Defense,0.50%
+University,Glory Level,2,112,221,1524,Archer Health,1.50%,Archer Defense,1.50%
+University,Glory Level,3,114,335,1551,Archer Health,2.50%,Archer Defense,2.50%
+University,Glory Level,4,117,452,1592,Archer Health,3.50%,Archer Defense,3.50%
+University,Glory Level,5,120,572,1633,Archer Health,4.50%,Archer Defense,4.50%
+University,Glory Level,6,355,927,4829,Archer Health,6.00%,Archer Defense,6.00%
+University,Glory Level,7,364,1291,4952,Archer Health,7.50%,Archer Defense,7.50%
+University,Glory Level,8,373,1664,5074,Archer Health,9.00%,Archer Defense,9.00%
+University,Glory Level,9,383,2047,5210,Archer Health,10.50%,Archer Defense,10.50%
+University,Glory Level,10,392,2439,5333,Archer Health,12.00%,Archer Defense,12.00%
+University,Glory Level,11,1078,3517,14664,Archer Health,14.00%,Archer Defense,14.00%
+University,Glory Level,12,1106,4623,15045,Archer Health,16.00%,Archer Defense,16.00%
+University,Glory Level,13,1134,5757,15425,Archer Health,18.00%,Archer Defense,18.00%
+University,Glory Level,14,1163,6920,15820,Archer Health,20.00%,Archer Defense,20.00%
+University,Glory Level,15,1191,8111,16201,Archer Health,22.00%,Archer Defense,22.00%
+University,Glory Level,16,1848,9959,25137,Archer Health,24.50%,Archer Defense,24.50%
+University,Glory Level,17,1896,11855,25790,Archer Health,27.00%,Archer Defense,27.00%
+University,Glory Level,18,1944,13799,26443,Archer Health,29.50%,Archer Defense,29.50%
+University,Glory Level,19,1993,15792,27110,Archer Health,32.00%,Archer Defense,32.00%
+University,Glory Level,20,2041,17833,27763,Archer Health,34.50%,Archer Defense,34.50%
+University,Glory Level,21,2926,20759,39801,Archer Health,37.50%,Archer Defense,37.50%
+University,Glory Level,22,3002,23761,40834,Archer Health,40.50%,Archer Defense,40.50%
+University,Glory Level,23,3078,26839,41868,Archer Health,43.50%,Archer Defense,43.50%
+University,Glory Level,24,3155,29994,42915,Archer Health,46.50%,Archer Defense,46.50%
+University,Glory Level,25,3231,33225,43949,Archer Health,49.50%,Archer Defense,49.50%
+University,Glory Level,26,3850,37075,52369,Archer Health,53.00%,Archer Defense,53.00%
+University,Glory Level,27,3950,41025,53729,Archer Health,56.50%,Archer Defense,56.50%
+University,Glory Level,28,4050,45075,55089,Archer Health,60.00%,Archer Defense,60.00%
+University,Glory Level,29,4151,49226,56463,Archer Health,63.50%,Archer Defense,63.50%
+University,Glory Level,30,4251,53477,57823,Archer Health,67.00%,Archer Defense,67.00%
+University,Glory Level,31,4312,57789,58653,Archer Health,71.00%,Archer Defense,71.00%
+University,Glory Level,32,4424,62213,60177,Archer Health,75.00%,Archer Defense,75.00%
+University,Glory Level,33,4536,66749,61700,Archer Health,79.00%,Archer Defense,79.00%
+University,Glory Level,34,4649,71398,63237,Archer Health,83.00%,Archer Defense,83.00%
+University,Glory Level,35,4761,76159,64761,Archer Health,87.00%,Archer Defense,87.00%
+University,Glory Level,36,4774,80933,64937,Archer Health,91.50%,Archer Defense,91.50%
+University,Glory Level,37,4898,85831,66624,Archer Health,96.00%,Archer Defense,96.00%
+University,Glory Level,38,5022,90853,68311,Archer Health,100.50%,Archer Defense,100.50%
+University,Glory Level,39,5147,96000,70011,Archer Health,105.00%,Archer Defense,105.00%
+University,Glory Level,40,5271,101271,71698,Archer Health,109.50%,Archer Defense,109.50%
+University,Glory Level,41,5390,106661,73316,Archer Health,114.50%,Archer Defense,114.50%
+University,Glory Level,42,5530,112191,75221,Archer Health,119.50%,Archer Defense,119.50%
+University,Glory Level,43,5670,117861,77125,Archer Health,124.50%,Archer Defense,124.50%
+University,Glory Level,44,5811,123672,79043,Archer Health,129.50%,Archer Defense,129.50%
+University,Glory Level,45,5951,129623,80947,Archer Health,134.50%,Archer Defense,134.50%
+University,Glory Level,46,6160,135783,83790,Archer Health,140.00%,Archer Defense,140.00%
+University,Glory Level,47,6320,142103,85966,Archer Health,145.50%,Archer Defense,145.50%
+University,Glory Level,48,6480,148583,88143,Archer Health,151.00%,Archer Defense,151.00%
+University,Glory Level,49,6640,155223,90333,Archer Health,156.50%,Archer Defense,156.50%
+University,Glory Level,50,6800,162023,92509,Archer Health,162.00%,Archer Defense,162.00%
+University,Glory Star,1,8257,8257,112312,Troop Protection Blessing,1.50%,,
+University,Glory Star,2,11204,19461,152400,Troop Protection Blessing,3.50%,,
+University,Glory Star,3,11509,30970,156556,Troop Protection Blessing,5.50%,,
+University,Glory Star,4,15072,46042,205014,Troop Protection Blessing,8.00%,,
+University,Glory Star,5,18991,65033,258318,Troop Protection Blessing,11.00%,,
+University,Glory Star,6,32297,97330,439317,Troop Protection Blessing,16.00%,,
+University,Glory Star,7,59345,156675,807244,Troop Protection Blessing,25.00%,,
+University,Glory Star,8,89367,246042,1215615,Troop Protection Blessing,37.00%,,
+University,Glory Star,9,126603,372645,1722121,Troop Protection Blessing,52.00%,,
+University,Glory Star,10,179355,552000,2439672,Troop Protection Blessing,69.00%,,
+Watchtower,Glory Level,1,109,109,1483,Cavalry Health,0.50%,Cavalry Defense,0.50%
+Watchtower,Glory Level,2,112,221,1524,Cavalry Health,1.50%,Cavalry Defense,1.50%
+Watchtower,Glory Level,3,114,335,1551,Cavalry Health,2.50%,Cavalry Defense,2.50%
+Watchtower,Glory Level,4,117,452,1592,Cavalry Health,3.50%,Cavalry Defense,3.50%
+Watchtower,Glory Level,5,120,572,1633,Cavalry Health,4.50%,Cavalry Defense,4.50%
+Watchtower,Glory Level,6,355,927,4829,Cavalry Health,6.00%,Cavalry Defense,6.00%
+Watchtower,Glory Level,7,364,1291,4952,Cavalry Health,7.50%,Cavalry Defense,7.50%
+Watchtower,Glory Level,8,373,1664,5074,Cavalry Health,9.00%,Cavalry Defense,9.00%
+Watchtower,Glory Level,9,383,2047,5210,Cavalry Health,10.50%,Cavalry Defense,10.50%
+Watchtower,Glory Level,10,392,2439,5333,Cavalry Health,12.00%,Cavalry Defense,12.00%
+Watchtower,Glory Level,11,1078,3517,14664,Cavalry Health,14.00%,Cavalry Defense,14.00%
+Watchtower,Glory Level,12,1106,4623,15045,Cavalry Health,16.00%,Cavalry Defense,16.00%
+Watchtower,Glory Level,13,1134,5757,15425,Cavalry Health,18.00%,Cavalry Defense,18.00%
+Watchtower,Glory Level,14,1163,6920,15820,Cavalry Health,20.00%,Cavalry Defense,20.00%
+Watchtower,Glory Level,15,1191,8111,16201,Cavalry Health,22.00%,Cavalry Defense,22.00%
+Watchtower,Glory Level,16,1848,9959,25137,Cavalry Health,24.50%,Cavalry Defense,24.50%
+Watchtower,Glory Level,17,1896,11855,25790,Cavalry Health,27.00%,Cavalry Defense,27.00%
+Watchtower,Glory Level,18,1944,13799,26443,Cavalry Health,29.50%,Cavalry Defense,29.50%
+Watchtower,Glory Level,19,1993,15792,27110,Cavalry Health,32.00%,Cavalry Defense,32.00%
+Watchtower,Glory Level,20,2041,17833,27763,Cavalry Health,34.50%,Cavalry Defense,34.50%
+Watchtower,Glory Level,21,2926,20759,39801,Cavalry Health,37.50%,Cavalry Defense,37.50%
+Watchtower,Glory Level,22,3002,23761,40834,Cavalry Health,40.50%,Cavalry Defense,40.50%
+Watchtower,Glory Level,23,3078,26839,41868,Cavalry Health,43.50%,Cavalry Defense,43.50%
+Watchtower,Glory Level,24,3155,29994,42915,Cavalry Health,46.50%,Cavalry Defense,46.50%
+Watchtower,Glory Level,25,3231,33225,43949,Cavalry Health,49.50%,Cavalry Defense,49.50%
+Watchtower,Glory Level,26,3850,37075,52369,Cavalry Health,53.00%,Cavalry Defense,53.00%
+Watchtower,Glory Level,27,3950,41025,53729,Cavalry Health,56.50%,Cavalry Defense,56.50%
+Watchtower,Glory Level,28,4050,45075,55089,Cavalry Health,60.00%,Cavalry Defense,60.00%
+Watchtower,Glory Level,29,4151,49226,56463,Cavalry Health,63.50%,Cavalry Defense,63.50%
+Watchtower,Glory Level,30,4251,53477,57823,Cavalry Health,67.00%,Cavalry Defense,67.00%
+Watchtower,Glory Level,31,4312,57789,58653,Cavalry Health,71.00%,Cavalry Defense,71.00%
+Watchtower,Glory Level,32,4424,62213,60177,Cavalry Health,75.00%,Cavalry Defense,75.00%
+Watchtower,Glory Level,33,4536,66749,61700,Cavalry Health,79.00%,Cavalry Defense,79.00%
+Watchtower,Glory Level,34,4649,71398,63237,Cavalry Health,83.00%,Cavalry Defense,83.00%
+Watchtower,Glory Level,35,4761,76159,64761,Cavalry Health,87.00%,Cavalry Defense,87.00%
+Watchtower,Glory Level,36,4774,80933,64937,Cavalry Health,91.50%,Cavalry Defense,91.50%
+Watchtower,Glory Level,37,4898,85831,66624,Cavalry Health,96.00%,Cavalry Defense,96.00%
+Watchtower,Glory Level,38,5022,90853,68311,Cavalry Health,100.50%,Cavalry Defense,100.50%
+Watchtower,Glory Level,39,5147,96000,70011,Cavalry Health,105.00%,Cavalry Defense,105.00%
+Watchtower,Glory Level,40,5271,101271,71698,Cavalry Health,109.50%,Cavalry Defense,109.50%
+Watchtower,Glory Level,41,5390,106661,73316,Cavalry Health,114.50%,Cavalry Defense,114.50%
+Watchtower,Glory Level,42,5530,112191,75221,Cavalry Health,119.50%,Cavalry Defense,119.50%
+Watchtower,Glory Level,43,5670,117861,77125,Cavalry Health,124.50%,Cavalry Defense,124.50%
+Watchtower,Glory Level,44,5811,123672,79043,Cavalry Health,129.50%,Cavalry Defense,129.50%
+Watchtower,Glory Level,45,5951,129623,80947,Cavalry Health,134.50%,Cavalry Defense,134.50%
+Watchtower,Glory Level,46,6160,135783,83790,Cavalry Health,140.00%,Cavalry Defense,140.00%
+Watchtower,Glory Level,47,6320,142103,85966,Cavalry Health,145.50%,Cavalry Defense,145.50%
+Watchtower,Glory Level,48,6480,148583,88143,Cavalry Health,151.00%,Cavalry Defense,151.00%
+Watchtower,Glory Level,49,6640,155223,90333,Cavalry Health,156.50%,Cavalry Defense,156.50%
+Watchtower,Glory Level,50,6800,162023,92509,Cavalry Health,162.00%,Cavalry Defense,162.00%
+Watchtower,Glory Star,1,8257,8257,112312,Troop Protection Blessing,1.50%,,
+Watchtower,Glory Star,2,11204,19461,152400,Troop Protection Blessing,3.50%,,
+Watchtower,Glory Star,3,11509,30970,156556,Troop Protection Blessing,5.50%,,
+Watchtower,Glory Star,4,15072,46042,205014,Troop Protection Blessing,8.00%,,
+Watchtower,Glory Star,5,18991,65033,258318,Troop Protection Blessing,11.00%,,
+Watchtower,Glory Star,6,32297,97330,439317,Troop Protection Blessing,16.00%,,
+Watchtower,Glory Star,7,59345,156675,807244,Troop Protection Blessing,25.00%,,
+Watchtower,Glory Star,8,89367,246042,1215615,Troop Protection Blessing,37.00%,,
+Watchtower,Glory Star,9,126603,372645,1722121,Troop Protection Blessing,52.00%,,
+Watchtower,Glory Star,10,179355,552000,2439672,Troop Protection Blessing,69.00%,,
+Market,Glory Level,1,76,76,1030,Troop Damage,0.30%,,
+Market,Glory Level,2,78,154,1058,Troop Damage,0.60%,,
+Market,Glory Level,3,80,234,1077,Troop Damage,0.90%,,
+Market,Glory Level,4,82,316,1106,Troop Damage,1.20%,,
+Market,Glory Level,5,84,400,1134,Troop Damage,1.50%,,
+Market,Glory Level,6,247,647,3354,Troop Damage,1.90%,,
+Market,Glory Level,7,253,900,3439,Troop Damage,2.30%,,
+Market,Glory Level,8,259,1159,3524,Troop Damage,2.70%,,
+Market,Glory Level,9,266,1425,3618,Troop Damage,3.10%,,
+Market,Glory Level,10,273,1698,3703,Troop Damage,3.50%,,
+Market,Glory Level,11,749,2447,10183,Troop Damage,4.00%,,
+Market,Glory Level,12,768,3215,10448,Troop Damage,4.50%,,
+Market,Glory Level,13,788,4003,10712,Troop Damage,5.00%,,
+Market,Glory Level,14,808,4811,10986,Troop Damage,5.50%,,
+Market,Glory Level,15,827,5638,11251,Troop Damage,6.00%,,
+Market,Glory Level,16,1284,6922,17457,Troop Damage,6.60%,,
+Market,Glory Level,17,1317,8239,17910,Troop Damage,7.20%,,
+Market,Glory Level,18,1350,9589,18363,Troop Damage,7.80%,,
+Market,Glory Level,19,1384,10973,18826,Troop Damage,8.40%,,
+Market,Glory Level,20,1418,12391,19280,Troop Damage,9.00%,,
+Market,Glory Level,21,2032,14423,27639,Troop Damage,9.70%,,
+Market,Glory Level,22,2085,16508,28357,Troop Damage,10.40%,,
+Market,Glory Level,23,2138,18646,29075,Troop Damage,11.10%,,
+Market,Glory Level,24,2191,20837,29803,Troop Damage,11.80%,,
+Market,Glory Level,25,2244,23081,30520,Troop Damage,12.50%,,
+Market,Glory Level,26,2674,25755,36367,Troop Damage,13.30%,,
+Market,Glory Level,27,2743,28498,37312,Troop Damage,14.10%,,
+Market,Glory Level,28,2813,31311,38257,Troop Damage,14.90%,,
+Market,Glory Level,29,2883,34194,39211,Troop Damage,15.70%,,
+Market,Glory Level,30,2952,37146,40155,Troop Damage,16.50%,,
+Market,Glory Level,31,2994,40140,40732,Troop Damage,17.40%,,
+Market,Glory Level,32,3072,43212,41789,Troop Damage,18.30%,,
+Market,Glory Level,33,3150,46362,42847,Troop Damage,19.20%,,
+Market,Glory Level,34,3228,49590,43915,Troop Damage,20.10%,,
+Market,Glory Level,35,3306,52896,44973,Troop Damage,21.00%,,
+Market,Glory Level,36,3315,56211,45096,Troop Damage,22.00%,,
+Market,Glory Level,37,3401,59612,46267,Troop Damage,23.00%,,
+Market,Glory Level,38,3487,63099,47438,Troop Damage,24.00%,,
+Market,Glory Level,39,3574,66673,48619,Troop Damage,25.00%,,
+Market,Glory Level,40,3660,70333,49790,Troop Damage,26.00%,,
+Market,Glory Level,41,3743,74076,50914,Troop Damage,27.10%,,
+Market,Glory Level,42,3840,77916,52237,Troop Damage,28.20%,,
+Market,Glory Level,43,3937,81853,53559,Troop Damage,29.30%,,
+Market,Glory Level,44,4035,85888,54891,Troop Damage,30.40%,,
+Market,Glory Level,45,4133,90021,56213,Troop Damage,31.50%,,
+Market,Glory Level,46,4278,94299,58188,Troop Damage,32.70%,,
+Market,Glory Level,47,4389,98688,59699,Troop Damage,33.90%,,
+Market,Glory Level,48,4500,103188,61210,Troop Damage,35.10%,,
+Market,Glory Level,49,4612,107800,62731,Troop Damage,36.30%,,
+Market,Glory Level,50,4723,112523,64243,Troop Damage,37.50%,,
+Market,Glory Star,1,5296,5296,72039,Troop Attack Blessing,0.96%,,
+Market,Glory Star,2,8084,13380,109962,Troop Attack Blessing,2.40%,,
+Market,Glory Star,3,8305,21685,112969,Troop Attack Blessing,3.84%,,
+Market,Glory Star,4,11600,33285,157789,Troop Attack Blessing,5.76%,,
+Market,Glory Star,5,12180,45465,165678,Troop Attack Blessing,7.68%,,
+Market,Glory Star,6,24858,70323,338131,Troop Attack Blessing,11.52%,,
+Market,Glory Star,7,38064,108387,517765,Troop Attack Blessing,17.28%,,
+Market,Glory Star,8,64485,172872,877156,Troop Attack Blessing,25.92%,,
+Market,Glory Star,9,89323,262195,1215015,Troop Attack Blessing,36.48%,,
+Market,Glory Star,10,121804,383999,1656837,Troop Attack Blessing,48.00%,,
+Hospital,Glory Level,1,109,109,1483,Siege Health,0.50%,Siege Defense,0.50%
+Hospital,Glory Level,2,112,221,1524,Siege Health,1.50%,Siege Defense,1.50%
+Hospital,Glory Level,3,114,335,1551,Siege Health,2.50%,Siege Defense,2.50%
+Hospital,Glory Level,4,117,452,1592,Siege Health,3.50%,Siege Defense,3.50%
+Hospital,Glory Level,5,120,572,1633,Siege Health,4.50%,Siege Defense,4.50%
+Hospital,Glory Level,6,355,927,4829,Siege Health,6.00%,Siege Defense,6.00%
+Hospital,Glory Level,7,364,1291,4952,Siege Health,7.50%,Siege Defense,7.50%
+Hospital,Glory Level,8,373,1664,5074,Siege Health,9.00%,Siege Defense,9.00%
+Hospital,Glory Level,9,383,2047,5210,Siege Health,10.50%,Siege Defense,10.50%
+Hospital,Glory Level,10,392,2439,5333,Siege Health,12.00%,Siege Defense,12.00%
+Hospital,Glory Level,11,1078,3517,14664,Siege Health,14.00%,Siege Defense,14.00%
+Hospital,Glory Level,12,1106,4623,15045,Siege Health,16.00%,Siege Defense,16.00%
+Hospital,Glory Level,13,1134,5757,15425,Siege Health,18.00%,Siege Defense,18.00%
+Hospital,Glory Level,14,1163,6920,15820,Siege Health,20.00%,Siege Defense,20.00%
+Hospital,Glory Level,15,1191,8111,16201,Siege Health,22.00%,Siege Defense,22.00%
+Hospital,Glory Level,16,1848,9959,25137,Siege Health,24.50%,Siege Defense,24.50%
+Hospital,Glory Level,17,1896,11855,25790,Siege Health,27.00%,Siege Defense,27.00%
+Hospital,Glory Level,18,1944,13799,26443,Siege Health,29.50%,Siege Defense,29.50%
+Hospital,Glory Level,19,1993,15792,27110,Siege Health,32.00%,Siege Defense,32.00%
+Hospital,Glory Level,20,2041,17833,27763,Siege Health,34.50%,Siege Defense,34.50%
+Hospital,Glory Level,21,2926,20759,39801,Siege Health,37.50%,Siege Defense,37.50%
+Hospital,Glory Level,22,3002,23761,40834,Siege Health,40.50%,Siege Defense,40.50%
+Hospital,Glory Level,23,3078,26839,41868,Siege Health,43.50%,Siege Defense,43.50%
+Hospital,Glory Level,24,3155,29994,42915,Siege Health,46.50%,Siege Defense,46.50%
+Hospital,Glory Level,25,3231,33225,43949,Siege Health,49.50%,Siege Defense,49.50%
+Hospital,Glory Level,26,3850,37075,52369,Siege Health,53.00%,Siege Defense,53.00%
+Hospital,Glory Level,27,3950,41025,53729,Siege Health,56.50%,Siege Defense,56.50%
+Hospital,Glory Level,28,4050,45075,55089,Siege Health,60.00%,Siege Defense,60.00%
+Hospital,Glory Level,29,4151,49226,56463,Siege Health,63.50%,Siege Defense,63.50%
+Hospital,Glory Level,30,4251,53477,57823,Siege Health,67.00%,Siege Defense,67.00%
+Hospital,Glory Level,31,4312,57789,58653,Siege Health,71.00%,Siege Defense,71.00%
+Hospital,Glory Level,32,4424,62213,60177,Siege Health,75.00%,Siege Defense,75.00%
+Hospital,Glory Level,33,4536,66749,61700,Siege Health,79.00%,Siege Defense,79.00%
+Hospital,Glory Level,34,4649,71398,63237,Siege Health,83.00%,Siege Defense,83.00%
+Hospital,Glory Level,35,4761,76159,64761,Siege Health,87.00%,Siege Defense,87.00%
+Hospital,Glory Level,36,4774,80933,64937,Siege Health,91.50%,Siege Defense,91.50%
+Hospital,Glory Level,37,4898,85831,66624,Siege Health,96.00%,Siege Defense,96.00%
+Hospital,Glory Level,38,5022,90853,68311,Siege Health,100.50%,Siege Defense,100.50%
+Hospital,Glory Level,39,5147,96000,70011,Siege Health,105.00%,Siege Defense,105.00%
+Hospital,Glory Level,40,5271,101271,71698,Siege Health,109.50%,Siege Defense,109.50%
+Hospital,Glory Level,41,5390,106661,73316,Siege Health,114.50%,Siege Defense,114.50%
+Hospital,Glory Level,42,5530,112191,75221,Siege Health,119.50%,Siege Defense,119.50%
+Hospital,Glory Level,43,5670,117861,77125,Siege Health,124.50%,Siege Defense,124.50%
+Hospital,Glory Level,44,5811,123672,79043,Siege Health,129.50%,Siege Defense,129.50%
+Hospital,Glory Level,45,5951,129623,80947,Siege Health,134.50%,Siege Defense,134.50%
+Hospital,Glory Level,46,6160,135783,83790,Siege Health,140.00%,Siege Defense,140.00%
+Hospital,Glory Level,47,6320,142103,85966,Siege Health,145.50%,Siege Defense,145.50%
+Hospital,Glory Level,48,6480,148583,88143,Siege Health,151.00%,Siege Defense,151.00%
+Hospital,Glory Level,49,6640,155223,90333,Siege Health,156.50%,Siege Defense,156.50%
+Hospital,Glory Level,50,6800,162023,92509,Siege Health,162.00%,Siege Defense,162.00%
+Hospital,Glory Star,1,11762,11762,159994,Troop Protection Blessing,2.04%,,
+Hospital,Glory Star,2,16876,28638,229557,Troop Protection Blessing,5.10%,,
+Hospital,Glory Star,3,17643,46281,239991,Troop Protection Blessing,8.16%,,
+Hospital,Glory Star,4,24644,70925,335226,Troop Protection Blessing,12.24%,,
+Hospital,Glory Star,5,25877,96802,351987,Troop Protection Blessing,16.32%,,
+Hospital,Glory Star,6,52810,149612,718341,Troop Protection Blessing,24.48%,,
+Hospital,Glory Star,7,80865,230477,1099960,Troop Protection Blessing,36.72%,,
+Hospital,Glory Star,8,136994,367471,1863461,Troop Protection Blessing,55.08%,,
+Hospital,Glory Star,9,189762,557233,2581239,Troop Protection Blessing,77.52%,,
+Hospital,Glory Star,10,258767,816000,3519871,Troop Protection Blessing,102.00%,,
+Wishing Land,Glory Level,1,76,76,1030,Troop Damage Received,-0.30%,,
+Wishing Land,Glory Level,2,78,154,1058,Troop Damage Received,-0.60%,,
+Wishing Land,Glory Level,3,80,234,1077,Troop Damage Received,-0.90%,,
+Wishing Land,Glory Level,4,82,316,1106,Troop Damage Received,-1.20%,,
+Wishing Land,Glory Level,5,84,400,1134,Troop Damage Received,-1.50%,,
+Wishing Land,Glory Level,6,247,647,3354,Troop Damage Received,-1.90%,,
+Wishing Land,Glory Level,7,253,900,3439,Troop Damage Received,-2.30%,,
+Wishing Land,Glory Level,8,259,1159,3524,Troop Damage Received,-2.70%,,
+Wishing Land,Glory Level,9,266,1425,3618,Troop Damage Received,-3.10%,,
+Wishing Land,Glory Level,10,273,1698,3703,Troop Damage Received,-3.50%,,
+Wishing Land,Glory Level,11,749,2447,10183,Troop Damage Received,-4.00%,,
+Wishing Land,Glory Level,12,768,3215,10448,Troop Damage Received,-4.50%,,
+Wishing Land,Glory Level,13,788,4003,10712,Troop Damage Received,-5.00%,,
+Wishing Land,Glory Level,14,808,4811,10986,Troop Damage Received,-5.50%,,
+Wishing Land,Glory Level,15,827,5638,11251,Troop Damage Received,-6.00%,,
+Wishing Land,Glory Level,16,1284,6922,17457,Troop Damage Received,-6.60%,,
+Wishing Land,Glory Level,17,1317,8239,17910,Troop Damage Received,-7.20%,,
+Wishing Land,Glory Level,18,1350,9589,18363,Troop Damage Received,-7.80%,,
+Wishing Land,Glory Level,19,1384,10973,18826,Troop Damage Received,-8.40%,,
+Wishing Land,Glory Level,20,1418,12391,19280,Troop Damage Received,-9.00%,,
+Wishing Land,Glory Level,21,2032,14423,27639,Troop Damage Received,-9.70%,,
+Wishing Land,Glory Level,22,2085,16508,28357,Troop Damage Received,-10.40%,,
+Wishing Land,Glory Level,23,2138,18646,29075,Troop Damage Received,-11.10%,,
+Wishing Land,Glory Level,24,2191,20837,29803,Troop Damage Received,-11.80%,,
+Wishing Land,Glory Level,25,2244,23081,30520,Troop Damage Received,-12.50%,,
+Wishing Land,Glory Level,26,2674,25755,36367,Troop Damage Received,-13.30%,,
+Wishing Land,Glory Level,27,2743,28498,37312,Troop Damage Received,-14.10%,,
+Wishing Land,Glory Level,28,2813,31311,38257,Troop Damage Received,-14.90%,,
+Wishing Land,Glory Level,29,2883,34194,39211,Troop Damage Received,-15.70%,,
+Wishing Land,Glory Level,30,2952,37146,40155,Troop Damage Received,-16.50%,,
+Wishing Land,Glory Level,31,2994,40140,40732,Troop Damage Received,-17.40%,,
+Wishing Land,Glory Level,32,3072,43212,41789,Troop Damage Received,-18.30%,,
+Wishing Land,Glory Level,33,3150,46362,42847,Troop Damage Received,-19.20%,,
+Wishing Land,Glory Level,34,3228,49590,43915,Troop Damage Received,-20.10%,,
+Wishing Land,Glory Level,35,3306,52896,44973,Troop Damage Received,-21.00%,,
+Wishing Land,Glory Level,36,3315,56211,45096,Troop Damage Received,-22.00%,,
+Wishing Land,Glory Level,37,3401,59612,46267,Troop Damage Received,-23.00%,,
+Wishing Land,Glory Level,38,3487,63099,47438,Troop Damage Received,-24.00%,,
+Wishing Land,Glory Level,39,3574,66673,48619,Troop Damage Received,-25.00%,,
+Wishing Land,Glory Level,40,3660,70333,49790,Troop Damage Received,-26.00%,,
+Wishing Land,Glory Level,41,3743,74076,50914,Troop Damage Received,-27.10%,,
+Wishing Land,Glory Level,42,3840,77916,52237,Troop Damage Received,-28.20%,,
+Wishing Land,Glory Level,43,3937,81853,53559,Troop Damage Received,-29.30%,,
+Wishing Land,Glory Level,44,4035,85888,54891,Troop Damage Received,-30.40%,,
+Wishing Land,Glory Level,45,4133,90021,56213,Troop Damage Received,-31.50%,,
+Wishing Land,Glory Level,46,4278,94299,58188,Troop Damage Received,-32.70%,,
+Wishing Land,Glory Level,47,4389,98688,59699,Troop Damage Received,-33.90%,,
+Wishing Land,Glory Level,48,4500,103188,61210,Troop Damage Received,-35.10%,,
+Wishing Land,Glory Level,49,4612,107800,62731,Troop Damage Received,-36.30%,,
+Wishing Land,Glory Level,50,4723,112523,64243,Troop Damage Received,-37.50%,,
+Wishing Land,Glory Star,1,5296,5296,72037,Troop Protection Blessing,0.96%,,
+Wishing Land,Glory Star,2,8084,13380,109967,Troop Protection Blessing,2.40%,,
+Wishing Land,Glory Star,3,8305,21685,112966,Troop Protection Blessing,3.84%,,
+Wishing Land,Glory Star,4,11600,33285,157794,Troop Protection Blessing,5.76%,,
+Wishing Land,Glory Star,5,12180,45465,165684,Troop Protection Blessing,7.68%,,
+Wishing Land,Glory Star,6,24858,70323,338131,Troop Protection Blessing,11.52%,,
+Wishing Land,Glory Star,7,38064,108387,517763,Troop Protection Blessing,17.28%,,
+Wishing Land,Glory Star,8,64485,172872,877152,Troop Protection Blessing,25.92%,,
+Wishing Land,Glory Star,9,89323,262195,1215017,Troop Protection Blessing,36.48%,,
+Wishing Land,Glory Star,10,121804,383999,1656842,Troop Protection Blessing,48.00%,,
+Hideout Cave,Glory Level,1,81,81,1099,Archer Damage,0.40%,Archer Damage Received,-0.40%
+Hideout Cave,Glory Level,2,83,164,1129,Archer Damage,0.80%,Archer Damage Received,-0.80%
+Hideout Cave,Glory Level,3,85,249,1149,Archer Damage,1.20%,Archer Damage Received,-1.20%
+Hideout Cave,Glory Level,4,87,336,1179,Archer Damage,1.60%,Archer Damage Received,-1.60%
+Hideout Cave,Glory Level,5,89,425,1210,Archer Damage,2.00%,Archer Damage Received,-2.00%
+Hideout Cave,Glory Level,6,263,688,3577,Archer Damage,2.70%,Archer Damage Received,-2.70%
+Hideout Cave,Glory Level,7,270,958,3668,Archer Damage,3.40%,Archer Damage Received,-3.40%
+Hideout Cave,Glory Level,8,277,1235,3759,Archer Damage,4.10%,Archer Damage Received,-4.10%
+Hideout Cave,Glory Level,9,284,1519,3859,Archer Damage,4.80%,Archer Damage Received,-4.80%
+Hideout Cave,Glory Level,10,291,1810,3950,Archer Damage,5.50%,Archer Damage Received,-5.50%
+Hideout Cave,Glory Level,11,799,2609,10862,Archer Damage,6.50%,Archer Damage Received,-6.50%
+Hideout Cave,Glory Level,12,820,3429,11144,Archer Damage,7.50%,Archer Damage Received,-7.50%
+Hideout Cave,Glory Level,13,840,4269,11426,Archer Damage,8.50%,Archer Damage Received,-8.50%
+Hideout Cave,Glory Level,14,862,5131,11719,Archer Damage,9.50%,Archer Damage Received,-9.50%
+Hideout Cave,Glory Level,15,883,6014,12001,Archer Damage,10.50%,Archer Damage Received,-10.50%
+Hideout Cave,Glory Level,16,1369,7383,18620,Archer Damage,11.80%,Archer Damage Received,-11.80%
+Hideout Cave,Glory Level,17,1405,8788,19104,Archer Damage,13.10%,Archer Damage Received,-13.10%
+Hideout Cave,Glory Level,18,1440,10228,19588,Archer Damage,14.40%,Archer Damage Received,-14.40%
+Hideout Cave,Glory Level,19,1477,11705,20081,Archer Damage,15.70%,Archer Damage Received,-15.70%
+Hideout Cave,Glory Level,20,1512,13217,20565,Archer Damage,17.00%,Archer Damage Received,-17.00%
+Hideout Cave,Glory Level,21,2168,15385,29482,Archer Damage,18.60%,Archer Damage Received,-18.60%
+Hideout Cave,Glory Level,22,2224,17609,30248,Archer Damage,20.20%,Archer Damage Received,-20.20%
+Hideout Cave,Glory Level,23,2280,19889,31013,Archer Damage,21.80%,Archer Damage Received,-21.80%
+Hideout Cave,Glory Level,24,2337,22226,31789,Archer Damage,23.40%,Archer Damage Received,-23.40%
+Hideout Cave,Glory Level,25,2393,24619,32555,Archer Damage,25.00%,Archer Damage Received,-25.00%
+Hideout Cave,Glory Level,26,2852,27471,38792,Archer Damage,26.90%,Archer Damage Received,-26.90%
+Hideout Cave,Glory Level,27,2926,30397,39800,Archer Damage,28.80%,Archer Damage Received,-28.80%
+Hideout Cave,Glory Level,28,3000,33397,40807,Archer Damage,30.70%,Archer Damage Received,-30.70%
+Hideout Cave,Glory Level,29,3075,36472,41825,Archer Damage,32.60%,Archer Damage Received,-32.60%
+Hideout Cave,Glory Level,30,3149,39621,42832,Archer Damage,34.50%,Archer Damage Received,-34.50%
+Hideout Cave,Glory Level,31,3194,42815,43447,Archer Damage,36.70%,Archer Damage Received,-36.70%
+Hideout Cave,Glory Level,32,3277,46092,44575,Archer Damage,38.90%,Archer Damage Received,-38.90%
+Hideout Cave,Glory Level,33,3360,49452,45704,Archer Damage,41.10%,Archer Damage Received,-41.10%
+Hideout Cave,Glory Level,34,3444,52896,46842,Archer Damage,43.30%,Archer Damage Received,-43.30%
+Hideout Cave,Glory Level,35,3527,56423,47971,Archer Damage,45.50%,Archer Damage Received,-45.50%
+Hideout Cave,Glory Level,36,3536,59959,48102,Archer Damage,48.00%,Archer Damage Received,-48.00%
+Hideout Cave,Glory Level,37,3628,63587,49351,Archer Damage,50.50%,Archer Damage Received,-50.50%
+Hideout Cave,Glory Level,38,3720,67307,50601,Archer Damage,53.00%,Archer Damage Received,-53.00%
+Hideout Cave,Glory Level,39,3813,71120,51860,Archer Damage,55.50%,Archer Damage Received,-55.50%
+Hideout Cave,Glory Level,40,3904,75024,53110,Archer Damage,58.00%,Archer Damage Received,-58.00%
+Hideout Cave,Glory Level,41,3992,79016,54309,Archer Damage,60.80%,Archer Damage Received,-60.80%
+Hideout Cave,Glory Level,42,4096,83112,55719,Archer Damage,63.60%,Archer Damage Received,-63.60%
+Hideout Cave,Glory Level,43,4200,87312,57130,Archer Damage,66.40%,Archer Damage Received,-66.40%
+Hideout Cave,Glory Level,44,4304,91616,58550,Archer Damage,69.20%,Archer Damage Received,-69.20%
+Hideout Cave,Glory Level,45,4408,96024,59961,Archer Damage,72.00%,Archer Damage Received,-72.00%
+Hideout Cave,Glory Level,46,4563,100587,62067,Archer Damage,75.10%,Archer Damage Received,-75.10%
+Hideout Cave,Glory Level,47,4681,105268,63679,Archer Damage,78.20%,Archer Damage Received,-78.20%
+Hideout Cave,Glory Level,48,4800,110068,65291,Archer Damage,81.30%,Archer Damage Received,-81.30%
+Hideout Cave,Glory Level,49,4919,114987,66913,Archer Damage,84.40%,Archer Damage Received,-84.40%
+Hideout Cave,Glory Level,50,5038,120025,68525,Archer Damage,87.50%,Archer Damage Received,-87.50%
+Hideout Cave,Glory Star,1,5296,5296,72039,Troop Attack Blessing,0.96%,,
+Hideout Cave,Glory Star,2,8084,13380,109962,Troop Attack Blessing,2.40%,,
+Hideout Cave,Glory Star,3,8305,21685,112969,Troop Attack Blessing,3.84%,,
+Hideout Cave,Glory Star,4,11600,33285,157789,Troop Attack Blessing,5.76%,,
+Hideout Cave,Glory Star,5,12180,45465,165678,Troop Attack Blessing,7.68%,,
+Hideout Cave,Glory Star,6,24858,70323,338131,Troop Attack Blessing,11.52%,,
+Hideout Cave,Glory Star,7,38064,108387,517765,Troop Attack Blessing,17.28%,,
+Hideout Cave,Glory Star,8,64485,172872,877156,Troop Attack Blessing,25.92%,,
+Hideout Cave,Glory Star,9,89323,262195,1215015,Troop Attack Blessing,36.48%,,
+Hideout Cave,Glory Star,10,121804,383999,1656837,Troop Attack Blessing,48.00%,,

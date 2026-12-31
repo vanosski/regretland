@@ -6,7 +6,7 @@ import '../index.css';
 const CeremonyPage = () => {
   useEffect(() => {
     document.body.style.backgroundImage = `
-        linear-gradient(to bottom, rgba(8,11,20,0.28) 0%, rgba(8,11,20,0.48) 55%, rgba(8,11,20,0.74) 100%),
+        linear-gradient(to bottom, rgba(8,11,20,0.48) 0%, rgba(8,11,20,0.62) 55%, rgba(8,11,20,0.82) 100%),
         url('/ceremony_banner.png')
     `;
     document.body.style.backgroundSize = 'cover';
@@ -29,10 +29,11 @@ const CeremonyPage = () => {
         initial.add(t.id);
       });
     });
-    // Default check some milestones
-    ['Glory Badge Tasks', 'Resource Tasks'].forEach(cat => {
-      if (plannerData.milestone_tasks[cat]) {
-        plannerData.milestone_tasks[cat].forEach(t => {
+    // Default check all milestones except Lion Skill Shard and Adv Recruitment Card (Gold Tasks included)
+    const excludedDefaults = new Set(['Lion Skill Tasks', 'Adv Recruitment Tasks']);
+    Object.entries(plannerData.milestone_tasks).forEach(([cat, tasks]) => {
+      if (!excludedDefaults.has(cat)) {
+        tasks.forEach(t => {
           initial.add(t.id);
         });
       }
@@ -135,7 +136,7 @@ const CeremonyPage = () => {
            onClick={() => toggleItem(t.id)}
            style={{
              display: 'flex', alignItems: 'center', padding: '1rem',
-             background: selectedItems.has(t.id) ? 'rgba(34, 211, 238, 0.18)' : 'rgba(255,255,255,0.09)',
+             background: selectedItems.has(t.id) ? 'rgba(12, 32, 48, 0.65)' : 'rgba(6, 8, 20, 0.55)',
              border: `1px solid ${selectedItems.has(t.id) ? 'rgba(34, 211, 238, 0.4)' : 'rgba(255,255,255,0.18)'}`,
              borderRadius: '8px', cursor: 'pointer', transition: 'all 0.2s'
            }}>
@@ -203,7 +204,7 @@ const CeremonyPage = () => {
   };
 
   const renderMilestones = () => {
-    const priorityOrder = ["Lion Skill Tasks", "Gold Tasks", "Adv Recruitment Tasks"];
+    const priorityOrder = ["Lion Skill Tasks", "Adv Recruitment Tasks", "Gold Tasks"];
     const categories = Object.keys(plannerData.milestone_tasks).sort((a, b) => {
         const indexA = priorityOrder.indexOf(a);
         const indexB = priorityOrder.indexOf(b);
@@ -224,7 +225,7 @@ const CeremonyPage = () => {
                      onClick={() => toggleItem(t.id)}
                      style={{
                        display: 'flex', alignItems: 'flex-start', padding: '0.75rem',
-                       background: selectedItems.has(t.id) ? 'rgba(34, 211, 238, 0.18)' : 'rgba(255,255,255,0.09)',
+                       background: selectedItems.has(t.id) ? 'rgba(12, 32, 48, 0.65)' : 'rgba(6, 8, 20, 0.55)',
                        border: `1px solid ${selectedItems.has(t.id) ? 'rgba(34, 211, 238, 0.4)' : 'rgba(255,255,255,0.18)'}`,
                        borderRadius: '8px', cursor: 'pointer', transition: 'all 0.2s'
                      }}>
@@ -247,7 +248,26 @@ const CeremonyPage = () => {
   };
 
   return (
-    <div className="calc-page fade-in-up" style={{ maxWidth: '1400px', margin: '0 auto', paddingTop: '4.5rem', paddingBottom: '4rem' }}>
+    <div className="calc-page ceremony-page fade-in-up" style={{ maxWidth: '1400px', margin: '0 auto', paddingTop: '4.5rem', paddingBottom: '4rem' }}>
+      <style>{`
+        @media (max-width: 768px) {
+          .ceremony-page {
+            font-size: 16px;
+          }
+          .ceremony-page p,
+          .ceremony-page span,
+          .ceremony-page label,
+          .ceremony-page button {
+            font-size: 1rem !important;
+          }
+          .ceremony-page h2 {
+            font-size: 1.5rem !important;
+          }
+          .ceremony-page h3 {
+            font-size: 1.25rem !important;
+          }
+        }
+      `}</style>
       <div style={{ display: 'flex', gap: '2.5rem', flexWrap: 'wrap', alignItems: 'flex-start' }}>
         
         {/* Sidebar Dashboard */}

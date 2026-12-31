@@ -9,7 +9,8 @@ import GloryPage    from './pages/GloryPage';
 import CeremonyPage from './pages/CeremonyPage';
 import HalloweenPage from './pages/HalloweenPage';
 import ChristmasPage from './pages/ChristmasPage';
-import { Wand2, Sparkles, Gem, Swords, Droplet, Crown, Ghost, Snowflake, Menu, X } from 'lucide-react';
+import GoldTopupPage from './pages/GoldTopupPage';
+import { Wand2, Sparkles, Gem, Swords, Droplet, Crown, Ghost, Snowflake, Coins, Menu, X } from 'lucide-react';
 import './index.css';
 
 import { useLocation } from 'react-router-dom';
@@ -341,6 +342,9 @@ function App() {
               <NavLink to="/christmas" onClick={() => setIsMenuOpen(false)} className={({ isActive }) => 'nav-link' + (isActive ? ' active' : '')} style={{display:'flex', alignItems:'center', gap:'6px'}}>
                 <Snowflake size={16} /> Christmas
               </NavLink>
+              <NavLink to="/gold-topup" onClick={() => setIsMenuOpen(false)} className={({ isActive }) => 'nav-link' + (isActive ? ' active' : '')} style={{display:'flex', alignItems:'center', gap:'6px'}}>
+                <Coins size={16} /> Gold Top-Up
+              </NavLink>
             </div>
           </div>
         </nav>
@@ -356,6 +360,7 @@ function App() {
             <Route path="/ceremony"  element={<CeremonyPage />} />
             <Route path="/halloween" element={<HalloweenPage />} />
             <Route path="/christmas" element={<ChristmasPage />} />
+            <Route path="/gold-topup" element={<GoldTopupPage />} />
           </Routes>
         </main>
 

@@ -75,6 +75,19 @@ const GemsPage = () => {
           backdrop-filter: blur(8px) !important;
           -webkit-backdrop-filter: blur(8px) !important;
         }
+        @media (max-width: 768px) {
+          .calc-page label,
+          .calc-page input,
+          .calc-page select,
+          .calc-page button,
+          .calc-page p,
+          .calc-page span {
+            font-size: 1rem !important;
+          }
+          .calc-page .page-title {
+            font-size: 1.75rem !important;
+          }
+        }
       `}</style>
       <div>
         <header className="page-header">
