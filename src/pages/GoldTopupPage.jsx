@@ -246,7 +246,7 @@ const GoldTopupPage = () => {
             >
               {tiers.map((t) => (
                 <option key={t.gold} value={String(t.gold)}>
-                  {t.gold.toLocaleString()} Gold (Worth ${t.worthUsd.toLocaleString()})
+                  {t.gold.toLocaleString()} Gold
                 </option>
               ))}
             </select>
@@ -352,20 +352,6 @@ const GoldTopupPage = () => {
                     </span>
                     <div style={{ display: 'flex', gap: '0.65rem', alignItems: 'center', fontSize: '0.84rem' }}>
                       <span style={{ color: '#10b981', fontWeight: 700 }}>Est. Cost: ${est.toFixed(0)}</span>
-                      <span
-                        style={{
-                          padding: '0.2rem 0.65rem',
-                          borderRadius: '6px',
-                          background: 'linear-gradient(135deg, #dc2626, #991b1b)',
-                          border: '1px solid rgba(248, 113, 113, 0.55)',
-                          color: '#fff',
-                          fontWeight: 800,
-                          fontSize: '0.78rem',
-                          boxShadow: '0 2px 10px rgba(220, 38, 38, 0.4)',
-                        }}
-                      >
-                        Worth ${t.worthUsd.toLocaleString()}
-                      </span>
                     </div>
                   </div>
 
